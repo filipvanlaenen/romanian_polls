@@ -10,7 +10,10 @@ Last result: **6.3%** (General Election of 1 December 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5.1% | 4.3–6.1% | 4.1–6.4% | 4.0–6.7% | 3.6–7.2% |
+| N/A | [Poll Average](average.html) | 4.7% | 3.7–5.8% | 3.4–6.1% | 3.2–6.3% | 2.9–6.9% |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 3.9% | 3.3–4.8% | 3.1–5.0% | 3.0–5.2% | 2.7–5.6% |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 5.0% | 4.2–5.9% | 4.0–6.2% | 3.8–6.4% | 3.5–6.9% |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 5.0% | 4.2–6.0% | 4.0–6.3% | 3.8–6.5% | 3.5–7.1% |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 5.0% | 4.3–6.0% | 4.0–6.2% | 3.9–6.5% | 3.5–7.0% |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 5.0% | 4.2–6.0% | 4.0–6.3% | 3.8–6.5% | 3.5–7.0% |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 5.5% | 4.8–6.5% | 4.5–6.8% | 4.3–7.1% | 4.0–7.6% |
@@ -58,13 +61,13 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 0.4% | 100% |  |
-| 3.5–4.5% | 18% | 99.6% |  |
-| 4.5–5.5% | 54% | 82% | Median |
-| 5.5–6.5% | 25% | 28% | Last Result |
-| 6.5–7.5% | 3% | 3% |  |
-| 7.5–8.5% | 0.2% | 0.2% |  |
+| 1.5–2.5% | 0.1% | 100% |  |
+| 2.5–3.5% | 8% | 99.9% |  |
+| 3.5–4.5% | 36% | 92% |  |
+| 4.5–5.5% | 41% | 57% | Median |
+| 5.5–6.5% | 14% | 16% | Last Result |
+| 6.5–7.5% | 1.3% | 1.4% |  |
+| 7.5–8.5% | 0% | 0% |  |
 | 8.5–9.5% | 0% | 0% |  |
 
 
@@ -76,7 +79,10 @@ Last result: **22** seats (General Election of 1 December 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17 | 15–21 | 14–22 | 13–23 | 12–25 |
+| N/A | [Poll Average](average.html) | 16 | 12–20 | 11–21 | 11–22 | 9–23 |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 13 | 11–16 | 10–17 | 10–17 | 9–19 |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 17 | 14–20 | 14–21 | 13–22 | 12–24 |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 17 | 14–20 | 13–21 | 13–22 | 11–24 |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 17 | 14–20 | 14–21 | 13–22 | 12–24 |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 17 | 14–21 | 13–22 | 13–22 | 12–24 |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 19 | 16–22 | 15–23 | 15–24 | 13–26 |
@@ -126,23 +132,25 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 11 | 0.1% | 100% |  |
-| 12 | 0.8% | 99.8% |  |
-| 13 | 3% | 99.0% |  |
-| 14 | 4% | 96% |  |
-| 15 | 11% | 92% |  |
-| 16 | 18% | 81% |  |
-| 17 | 15% | 62% | Median |
-| 18 | 14% | 47% |  |
-| 19 | 12% | 33% |  |
-| 20 | 9% | 21% |  |
-| 21 | 7% | 13% |  |
-| 22 | 3% | 6% | Last Result |
-| 23 | 1.5% | 3% |  |
-| 24 | 0.8% | 2% |  |
-| 25 | 0.4% | 0.7% |  |
-| 26 | 0.2% | 0.3% |  |
-| 27 | 0.1% | 0.1% |  |
-| 28 | 0% | 0% |  |
+| 8 | 0.1% | 100% |  |
+| 9 | 0.5% | 99.9% |  |
+| 10 | 2% | 99.5% |  |
+| 11 | 3% | 98% |  |
+| 12 | 6% | 94% |  |
+| 13 | 9% | 88% |  |
+| 14 | 12% | 79% |  |
+| 15 | 13% | 67% |  |
+| 16 | 13% | 54% | Median |
+| 17 | 12% | 41% |  |
+| 18 | 11% | 29% |  |
+| 19 | 8% | 18% |  |
+| 20 | 5% | 11% |  |
+| 21 | 3% | 5% |  |
+| 22 | 1.5% | 3% | Last Result |
+| 23 | 0.7% | 1.1% |  |
+| 24 | 0.3% | 0.4% |  |
+| 25 | 0.1% | 0.2% |  |
+| 26 | 0% | 0.1% |  |
+| 27 | 0% | 0% |  |
 
 
