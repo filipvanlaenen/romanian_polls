@@ -6,7 +6,15 @@
   </author>
   <id>https://filipvanlaenen.github.io/romanian_polls</id>
   <title>All Registered Polls for the Camera Deputaților</title>
-  <updated>2026-11-20T23:24:18.805787+01:00</updated>
+  <updated>2026-12-12T15:52:37.714583+01:00</updated>
+  <entry>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Partidul Social Democrat: 17.6–22.6%, 60–78 seats</li><li>Partidul S.O.S. România: 2.8–5.2%, 0–17 seats</li><li>Partidul Național Liberal: 15.7–20.5%, 53–70 seats</li><li>Sănătate, Educație, Natură, Sustenabilitate: 1.5–3.4%, 0 seats</li><li>Uniunea Salvați România: 9.5–13.4%, 32–46 seats</li><li>Romániai Magyar Demokrata Szövetség: 3.4–6.0%, 11–20 seats</li><li>Partidul Oamenilor Tineri: 1.7–3.7%, 0 seats</li><li>Partidul Mișcarea Populară: 0.3–1.4%, 0 seats</li><li>Alianța pentru Unirea Românilor: 33.7–39.6%, 117–137 seats</li></ul></div></content>
+    <id>https://filipvanlaenen.github.io/romanian_polls/2026-12-06-ARP.html</id>
+    <link href="https://filipvanlaenen.github.io/romanian_polls/2026-12-06-ARP.html"/>
+    <title>Opinion Poll by ARP, 4–6 December 2026</title>
+    <updated>2026-12-12T15:52:37.714583+01:00</updated>
+    <dc:date>2026-12-12T15:52:37.714583+01:00</dc:date>
+  </entry>
   <entry>
     <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Partidul Social Democrat: 22.2–27.1%, 77–94 seats</li><li>Partidul S.O.S. România: 1.4–3.1%, 0 seats</li><li>Partidul Național Liberal: 13.2–17.3%, 46–60 seats</li><li>Sănătate, Educație, Natură, Sustenabilitate: 2.2–4.1%, 0 seats</li><li>Uniunea Salvați România: 10.2–13.8%, 35–48 seats</li><li>Romániai Magyar Demokrata Szövetség: 3.0–5.2%, 10–17 seats</li><li>Partidul Oamenilor Tineri: 1.2–2.8%, 0 seats</li><li>Alianța pentru Unirea Românilor: 31.9–37.3%, 111–129 seats</li></ul></div></content>
     <id>https://filipvanlaenen.github.io/romanian_polls/2026-11-02-INSCOP.html</id>
@@ -311,5 +319,5 @@
     <updated>2025-07-08T08:19:48.319183+02:00</updated>
     <dc:date>2025-07-08T08:19:48.319183+02:00</dc:date>
   </entry>
-  <dc:date>2026-11-20T23:24:18.805787+01:00</dc:date>
+  <dc:date>2026-12-12T15:52:37.714583+01:00</dc:date>
 </feed>
