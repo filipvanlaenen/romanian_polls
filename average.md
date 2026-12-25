@@ -6,15 +6,15 @@
 
 The table below lists the polls on which the average is based. They are the most recent polls (less than 90 days old) registered and analyzed so far.
 
-| Period     | Polling firm/Commissioner(s) | PSD | AUR | PNL | USR | SOSRO | POT | RMDSZ | SENS | FD | PMP | REPER | DREPT | MINOR |
-|:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 December 2024 | General Election | 22.0% <br> 86 | 18.0% <br> 63 | 13.2% <br> 49 | 12.4% <br> 40 | 7.4% <br> 28 | 6.5% <br> 24 | 6.3% <br> 22 | 3.0% <br> 0 | 2.0% <br> 0 | 2.0% <br> 0 | 1.2% <br> 0 | 1.2% <br> 0 | 0.0% <br> 19 |
-| N/A | Poll Average | 18–28% <br> 63–98 | 32–39% <br> 111–133 | 13–20% <br> 46–68 | 7–13% <br> 24–46 | 1–5% <br> 0 | 1–4% <br> 0 | 3–6% <br> 11–21 | 2–5% <br> 0 | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
-| [4–6 December 2026](2026-12-06-ARP.html) | ARP | 18–23% <br> 60–78 | 34–40% <br> 117–137 | 16–21% <br> 53–70 | 9–13% <br> 32–46 | 3–5% <br> 0–17 | 2–4% <br> 0 | 3–6% <br> 11–20 | 2–3% <br> 0 | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
-| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 22–27% <br> 77–94 | 32–37% <br> 111–129 | 13–17% <br> 46–60 | 10–14% <br> 35–48 | 1–3% <br> 0 | 1–3% <br> 0 | 3–5% <br> 10–17 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 23–29% <br> 82–101 | 31–37% <br> 110–129 | 14–18% <br> 49–64 | 6–10% <br> 22–34 | 1–3% <br> 0 | N/A <br> N/A | 4–6% <br> 13–22 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 23–29% <br> 79–98 | 32–38% <br> 109–130 | 13–17% <br> 44–59 | 8–12% <br> 28–41 | 1–3% <br> 0 | N/A <br> N/A | 4–7% <br> 13–22 | 3–5% <br> 0–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
-| 1 December 2024 | General Election | 22.0% <br> 86 | 18.0% <br> 63 | 13.2% <br> 49 | 12.4% <br> 40 | 7.4% <br> 28 | 6.5% <br> 24 | 6.3% <br> 22 | 3.0% <br> 0 | 2.0% <br> 0 | 2.0% <br> 0 | 1.2% <br> 0 | 1.2% <br> 0 | 0.0% <br> 19 |
+| Period     | Polling firm/Commissioner(s) | PSD | AUR | PNL | USR | SOSRO | POT | RMDSZ | SENS | FD | PMP | REPER | DREPT | PNRR | MINOR |
+|:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| 1 December 2024 | General Election | 22.0% <br> 86 | 18.0% <br> 63 | 13.2% <br> 49 | 12.4% <br> 40 | 7.4% <br> 28 | 6.5% <br> 24 | 6.3% <br> 22 | 3.0% <br> 0 | 2.0% <br> 0 | 2.0% <br> 0 | 1.2% <br> 0 | 1.2% <br> 0 | 0.0% <br> 0 | 0.0% <br> 19 |
+| N/A | Poll Average | 18–27% <br> 63–96 | 31–39% <br> 110–135 | 13–20% <br> 46–68 | 8–13% <br> 28–46 | 1–5% <br> 0 | 1–4% <br> 0 | 3–6% <br> 11–22 | 1–4% <br> 0 | N/A <br> N/A | 0–2% <br> 0 | 1–2% <br> 0 | 1–2% <br> 0 | 3–5% <br> 0–17 | N/A <br> 19 |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 23–28% <br> 80–97 | 30–36% <br> 108–126 | 14–18% <br> 49–64 | 7–11% <br> 26–38 | 2–4% <br> 0 | N/A <br> N/A | 4–6% <br> 13–22 | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 3–5% <br> 0–17 | N/A <br> 19 |
+| [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 22–28% <br> 78–96 | 32–38% <br> 112–132 | 13–17% <br> 45–60 | 8–12% <br> 28–41 | 1–2% <br> 0 | N/A <br> N/A | 4–7% <br> 12–23 | 1–3% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | 1–2% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> 19 |
+| [4–6 December 2026](2026-12-06-ARP.html) | ARP | 18–23% <br> 60–78 | 34–40% <br> 115–137 | 16–21% <br> 53–70 | 9–13% <br> 32–46 | 3–5% <br> 0–17 | 2–4% <br> 0 | 3–6% <br> 11–21 | 2–3% <br> 0 | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 22–27% <br> 77–94 | 32–37% <br> 111–129 | 13–17% <br> 46–60 | 10–14% <br> 35–48 | 1–3% <br> 0 | 1–3% <br> 0 | 3–5% <br> 10–17 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> 19 |
+| 1 December 2024 | General Election | 22.0% <br> 86 | 18.0% <br> 63 | 13.2% <br> 49 | 12.4% <br> 40 | 7.4% <br> 28 | 6.5% <br> 24 | 6.3% <br> 22 | 3.0% <br> 0 | 2.0% <br> 0 | 2.0% <br> 0 | 1.2% <br> 0 | 1.2% <br> 0 | 0.0% <br> 0 | 0.0% <br> 19 |
 
 Only polls for which at least the sample size has been published are included in the table above.
 
@@ -33,6 +33,7 @@ Only polls for which at least the sample size has been published are included in
 + **PMP:** Partidul Mișcarea Populară
 + **REPER:** Reînnoim Proiectul European al României
 + **DREPT:** Dreptate și Respect în Europa Pentru Toți
++ **PNRR:** Partidul Naționalist Reformarea României
 + **MINOR:** Parties of ethnic minorities
 + **N/A (single party):** Party not included the published results
 + **N/A (entire row):** Calculation for this opinion poll not started yet
@@ -45,18 +46,19 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#partidul-social-democrat">Partidul Social Democrat</a> | 22.0% | 24.9% | 19.7–27.2% |19.0–27.8% | 18.4–28.3% | 17.5–29.3% |
-| <a href="#alianța-pentru-unirea-românilor">Alianța pentru Unirea Românilor</a> | 18.0% | 35.0% | 32.9–37.4% |32.3–38.1% | 31.8–38.7% | 30.9–39.8% |
-| <a href="#partidul-național-liberal">Partidul Național Liberal</a> | 13.2% | 15.9% | 14.1–18.4% |13.7–19.1% | 13.3–19.6% | 12.7–20.6% |
-| <a href="#uniunea-salvați-românia">Uniunea Salvați România</a> | 12.4% | 10.6% | 7.8–12.5% |7.3–13.0% | 7.0–13.3% | 6.4–14.1% |
-| <a href="#partidul-s.o.s.-românia">Partidul S.O.S. România</a> | 7.4% | 2.3% | 1.6–4.0% |1.5–4.4% | 1.4–4.7% | 1.2–5.2% |
+| <a href="#partidul-social-democrat">Partidul Social Democrat</a> | 22.0% | 24.3% | 19.7–26.3% |19.0–26.9% | 18.4–27.3% | 17.5–28.2% |
+| <a href="#alianța-pentru-unirea-românilor">Alianța pentru Unirea Românilor</a> | 18.0% | 34.8% | 32.4–37.4% |31.7–38.1% | 31.2–38.7% | 30.2–39.8% |
+| <a href="#partidul-național-liberal">Partidul Național Liberal</a> | 13.2% | 15.9% | 14.2–18.4% |13.7–19.1% | 13.4–19.6% | 12.7–20.6% |
+| <a href="#uniunea-salvați-românia">Uniunea Salvați România</a> | 12.4% | 10.6% | 8.7–12.5% |8.3–13.0% | 8.0–13.3% | 7.4–14.1% |
+| <a href="#partidul-s.o.s.-românia">Partidul S.O.S. România</a> | 7.4% | 2.6% | 1.0–4.1% |0.8–4.4% | 0.7–4.7% | 0.5–5.3% |
 | <a href="#partidul-oamenilor-tineri">Partidul Oamenilor Tineri</a> | 6.5% | 2.2% | 1.6–3.0% |1.4–3.3% | 1.3–3.5% | 1.1–3.9% |
-| <a href="#romániai-magyar-demokrata-szövetség">Romániai Magyar Demokrata Szövetség</a> | 6.3% | 4.7% | 3.7–5.7% |3.4–6.0% | 3.3–6.3% | 2.9–6.8% |
-| <a href="#sănătate,-educație,-natură,-sustenabilitate">Sănătate, Educație, Natură, Sustenabilitate</a> | 3.0% | 3.1% | 2.2–4.3% |2.0–4.6% | 1.8–4.9% | 1.5–5.5% |
+| <a href="#romániai-magyar-demokrata-szövetség">Romániai Magyar Demokrata Szövetség</a> | 6.3% | 4.7% | 3.7–5.7% |3.5–6.0% | 3.3–6.3% | 2.9–6.8% |
+| <a href="#sănătate,-educație,-natură,-sustenabilitate">Sănătate, Educație, Natură, Sustenabilitate</a> | 3.0% | 2.3% | 1.7–3.3% |1.5–3.5% | 1.4–3.8% | 1.2–4.2% |
 | <a href="#forța-dreptei">Forța Dreptei</a> | 2.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#partidul-mișcarea-populară">Partidul Mișcarea Populară</a> | 2.0% | 0.8% | 0.5–1.2% |0.4–1.3% | 0.3–1.4% | 0.3–1.7% |
-| <a href="#reînnoim-proiectul-european-al-româniei">Reînnoim Proiectul European al României</a> | 1.2% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#dreptate-și-respect-în-europa-pentru-toți">Dreptate și Respect în Europa Pentru Toți</a> | 1.2% | N/A | N/A |N/A | N/A | N/A |
+| <a href="#partidul-mișcarea-populară">Partidul Mișcarea Populară</a> | 2.0% | 0.9% | 0.5–1.4% |0.5–1.6% | 0.4–1.7% | 0.3–2.0% |
+| <a href="#reînnoim-proiectul-european-al-româniei">Reînnoim Proiectul European al României</a> | 1.2% | 1.1% | 0.7–1.5% |0.6–1.7% | 0.6–1.8% | 0.4–2.1% |
+| <a href="#dreptate-și-respect-în-europa-pentru-toți">Dreptate și Respect în Europa Pentru Toți</a> | 1.2% | 1.1% | 0.7–1.5% |0.6–1.7% | 0.6–1.8% | 0.4–2.1% |
+| <a href="#partidul-naționalist-reformarea-româniei">Partidul Naționalist Reformarea României</a> | 0.0% | 4.0% | 3.4–4.8% |3.2–5.1% | 3.0–5.3% | 2.8–5.7% |
 | <a href="#parties-of-ethnic-minorities">Parties of ethnic minorities</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 
 ### Partidul Social Democrat
@@ -71,16 +73,15 @@ Only polls for which at least the sample size has been published are included in
 | 18.5–19.5% | 6% | 97% |  |
 | 19.5–20.5% | 8% | 91% |  |
 | 20.5–21.5% | 6% | 84% |  |
-| 21.5–22.5% | 4% | 78% | Last Result |
-| 22.5–23.5% | 6% | 74% |  |
-| 23.5–24.5% | 12% | 69% |  |
-| 24.5–25.5% | 18% | 56% | Median |
-| 25.5–26.5% | 18% | 38% |  |
-| 26.5–27.5% | 12% | 19% |  |
-| 27.5–28.5% | 5% | 7% |  |
-| 28.5–29.5% | 2% | 2% |  |
-| 29.5–30.5% | 0.3% | 0.3% |  |
-| 30.5–31.5% | 0% | 0% |  |
+| 21.5–22.5% | 5% | 78% | Last Result |
+| 22.5–23.5% | 9% | 73% |  |
+| 23.5–24.5% | 19% | 64% | Median |
+| 24.5–25.5% | 22% | 45% |  |
+| 25.5–26.5% | 15% | 23% |  |
+| 26.5–27.5% | 6% | 8% |  |
+| 27.5–28.5% | 1.5% | 2% |  |
+| 28.5–29.5% | 0.2% | 0.3% |  |
+| 29.5–30.5% | 0% | 0% |  |
 
 ### Alianța pentru Unirea Românilor
 
@@ -99,18 +100,18 @@ Only polls for which at least the sample size has been published are included in
 | 25.5–26.5% | 0% | 100% |  |
 | 26.5–27.5% | 0% | 100% |  |
 | 27.5–28.5% | 0% | 100% |  |
-| 28.5–29.5% | 0% | 100% |  |
-| 29.5–30.5% | 0.2% | 100% |  |
-| 30.5–31.5% | 1.4% | 99.8% |  |
-| 31.5–32.5% | 5% | 98% |  |
-| 32.5–33.5% | 13% | 93% |  |
-| 33.5–34.5% | 20% | 81% |  |
-| 34.5–35.5% | 22% | 60% | Median |
-| 35.5–36.5% | 18% | 38% |  |
-| 36.5–37.5% | 11% | 20% |  |
-| 37.5–38.5% | 6% | 9% |  |
+| 28.5–29.5% | 0.1% | 100% |  |
+| 29.5–30.5% | 0.7% | 99.9% |  |
+| 30.5–31.5% | 3% | 99.1% |  |
+| 31.5–32.5% | 8% | 96% |  |
+| 32.5–33.5% | 14% | 88% |  |
+| 33.5–34.5% | 19% | 74% |  |
+| 34.5–35.5% | 19% | 55% | Median |
+| 35.5–36.5% | 16% | 35% |  |
+| 36.5–37.5% | 11% | 19% |  |
+| 37.5–38.5% | 5% | 8% |  |
 | 38.5–39.5% | 2% | 3% |  |
-| 39.5–40.5% | 0.6% | 0.8% |  |
+| 39.5–40.5% | 0.6% | 0.7% |  |
 | 40.5–41.5% | 0.1% | 0.1% |  |
 | 41.5–42.5% | 0% | 0% |  |
 
@@ -123,11 +124,11 @@ Only polls for which at least the sample size has been published are included in
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0.3% | 100% |  |
 | 12.5–13.5% | 3% | 99.6% | Last Result |
-| 13.5–14.5% | 14% | 96% |  |
+| 13.5–14.5% | 13% | 96% |  |
 | 14.5–15.5% | 24% | 83% |  |
-| 15.5–16.5% | 23% | 59% | Median |
+| 15.5–16.5% | 24% | 59% | Median |
 | 16.5–17.5% | 16% | 35% |  |
-| 17.5–18.5% | 11% | 20% |  |
+| 17.5–18.5% | 11% | 19% |  |
 | 18.5–19.5% | 6% | 9% |  |
 | 19.5–20.5% | 2% | 3% |  |
 | 20.5–21.5% | 0.5% | 0.6% |  |
@@ -140,13 +141,12 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 0.8% | 100% |  |
-| 6.5–7.5% | 6% | 99.2% |  |
-| 7.5–8.5% | 13% | 93% |  |
-| 8.5–9.5% | 13% | 80% |  |
-| 9.5–10.5% | 17% | 68% |  |
-| 10.5–11.5% | 23% | 51% | Median |
+| 5.5–6.5% | 0% | 100% |  |
+| 6.5–7.5% | 0.7% | 100% |  |
+| 7.5–8.5% | 7% | 99.3% |  |
+| 8.5–9.5% | 18% | 92% |  |
+| 9.5–10.5% | 22% | 74% |  |
+| 10.5–11.5% | 23% | 52% | Median |
 | 11.5–12.5% | 19% | 28% | Last Result |
 | 12.5–13.5% | 8% | 10% |  |
 | 13.5–14.5% | 1.5% | 2% |  |
@@ -159,12 +159,12 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0% | 100% |  |
-| 0.5–1.5% | 7% | 100% |  |
-| 1.5–2.5% | 56% | 93% | Median |
-| 2.5–3.5% | 19% | 37% |  |
-| 3.5–4.5% | 14% | 18% |  |
-| 4.5–5.5% | 3% | 3% |  |
+| 0.0–0.5% | 0.6% | 100% |  |
+| 0.5–1.5% | 24% | 99.4% |  |
+| 1.5–2.5% | 25% | 76% |  |
+| 2.5–3.5% | 29% | 51% | Median |
+| 3.5–4.5% | 18% | 22% |  |
+| 4.5–5.5% | 3% | 4% |  |
 | 5.5–6.5% | 0.2% | 0.2% |  |
 | 6.5–7.5% | 0% | 0% | Last Result |
 
@@ -190,10 +190,10 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 7% | 100% |  |
-| 3.5–4.5% | 38% | 93% |  |
-| 4.5–5.5% | 41% | 55% | Median |
+| 3.5–4.5% | 37% | 93% |  |
+| 4.5–5.5% | 42% | 56% | Median |
 | 5.5–6.5% | 13% | 14% | Last Result |
-| 6.5–7.5% | 1.1% | 1.1% |  |
+| 6.5–7.5% | 1.0% | 1.0% |  |
 | 7.5–8.5% | 0% | 0% |  |
 
 ### Sănătate, Educație, Natură, Sustenabilitate
@@ -203,13 +203,12 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% |  |
-| 0.5–1.5% | 0.7% | 100% |  |
-| 1.5–2.5% | 23% | 99.3% |  |
-| 2.5–3.5% | 47% | 77% | Last Result, Median |
-| 3.5–4.5% | 24% | 29% |  |
-| 4.5–5.5% | 5% | 6% |  |
-| 5.5–6.5% | 0.4% | 0.4% |  |
-| 6.5–7.5% | 0% | 0% |  |
+| 0.5–1.5% | 6% | 100% |  |
+| 1.5–2.5% | 57% | 94% | Median |
+| 2.5–3.5% | 33% | 38% | Last Result |
+| 3.5–4.5% | 5% | 5% |  |
+| 4.5–5.5% | 0.1% | 0.1% |  |
+| 5.5–6.5% | 0% | 0% |  |
 
 ### Partidul Mișcarea Populară
 
@@ -217,10 +216,49 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 19% | 100% |  |
-| 0.5–1.5% | 80% | 81% | Median |
-| 1.5–2.5% | 1.2% | 1.2% | Last Result |
+| 0.0–0.5% | 11% | 100% |  |
+| 0.5–1.5% | 84% | 89% | Median |
+| 1.5–2.5% | 5% | 5% | Last Result |
 | 2.5–3.5% | 0% | 0% |  |
+
+### Reînnoim Proiectul European al României
+
+*For a full overview of the results for this party, see the [Reînnoim Proiectul European al României](party-reînnoimproiectuleuropeanalromâniei.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 2% | 100% |  |
+| 0.5–1.5% | 88% | 98% | Last Result, Median |
+| 1.5–2.5% | 9% | 9% |  |
+| 2.5–3.5% | 0% | 0% |  |
+| 3.5–4.5% | 0% | 0% |  |
+
+### Dreptate și Respect în Europa Pentru Toți
+
+*For a full overview of the results for this party, see the [Dreptate și Respect în Europa Pentru Toți](party-dreptateșirespectîneuropapentrutoți.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 2% | 100% |  |
+| 0.5–1.5% | 88% | 98% | Last Result, Median |
+| 1.5–2.5% | 9% | 9% |  |
+| 2.5–3.5% | 0% | 0% |  |
+| 3.5–4.5% | 0% | 0% |  |
+
+### Partidul Naționalist Reformarea României
+
+*For a full overview of the results for this party, see the [Partidul Naționalist Reformarea României](party-partidulnaționalistreformarearomâniei.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 0% | 100% | Last Result |
+| 0.5–1.5% | 0% | 100% |  |
+| 1.5–2.5% | 0.1% | 100% |  |
+| 2.5–3.5% | 18% | 99.9% |  |
+| 3.5–4.5% | 62% | 82% | Median |
+| 4.5–5.5% | 19% | 20% |  |
+| 5.5–6.5% | 0.9% | 0.9% |  |
+| 6.5–7.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -233,18 +271,19 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#partidul-social-democrat">Partidul Social Democrat</a> | 86 | 86 | 67–94 |65–96 | 63–98 | 60–102 |
-| <a href="#alianța-pentru-unirea-românilor">Alianța pentru Unirea Românilor</a> | 63 | 121 | 114–130 |112–132 | 111–133 | 107–138 |
-| <a href="#partidul-național-liberal">Partidul Național Liberal</a> | 49 | 55 | 48–63 |47–66 | 46–68 | 43–70 |
-| <a href="#uniunea-salvați-românia">Uniunea Salvați România</a> | 40 | 36 | 27–43 |25–45 | 24–46 | 22–48 |
-| <a href="#partidul-s.o.s.-românia">Partidul S.O.S. România</a> | 28 | 0 | 0 |0 | 0 | 0–17 |
+| <a href="#partidul-social-democrat">Partidul Social Democrat</a> | 86 | 85 | 67–93 |65–93 | 63–96 | 59–98 |
+| <a href="#alianța-pentru-unirea-românilor">Alianța pentru Unirea Românilor</a> | 63 | 121 | 114–128 |112–133 | 110–135 | 107–138 |
+| <a href="#partidul-național-liberal">Partidul Național Liberal</a> | 49 | 55 | 49–64 |47–66 | 46–68 | 44–71 |
+| <a href="#uniunea-salvați-românia">Uniunea Salvați România</a> | 40 | 36 | 30–43 |29–44 | 28–46 | 26–48 |
+| <a href="#partidul-s.o.s.-românia">Partidul S.O.S. România</a> | 28 | 0 | 0 |0 | 0 | 0–18 |
 | <a href="#partidul-oamenilor-tineri">Partidul Oamenilor Tineri</a> | 24 | 0 | 0 |0 | 0 | 0 |
-| <a href="#romániai-magyar-demokrata-szövetség">Romániai Magyar Demokrata Szövetség</a> | 22 | 16 | 12–19 |11–20 | 11–21 | 10–23 |
-| <a href="#sănătate,-educație,-natură,-sustenabilitate">Sănătate, Educație, Natură, Sustenabilitate</a> | 0 | 0 | 0 |0 | 0 | 0–18 |
+| <a href="#romániai-magyar-demokrata-szövetség">Romániai Magyar Demokrata Szövetség</a> | 22 | 16 | 12–20 |12–21 | 11–22 | 10–24 |
+| <a href="#sănătate,-educație,-natură,-sustenabilitate">Sănătate, Educație, Natură, Sustenabilitate</a> | 0 | 0 | 0 |0 | 0 | 0 |
 | <a href="#forța-dreptei">Forța Dreptei</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partidul-mișcarea-populară">Partidul Mișcarea Populară</a> | 0 | 0 | 0 |0 | 0 | 0 |
-| <a href="#reînnoim-proiectul-european-al-româniei">Reînnoim Proiectul European al României</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#dreptate-și-respect-în-europa-pentru-toți">Dreptate și Respect în Europa Pentru Toți</a> | 0 | N/A | N/A |N/A | N/A | N/A |
+| <a href="#reînnoim-proiectul-european-al-româniei">Reînnoim Proiectul European al României</a> | 0 | 0 | 0 |0 | 0 | 0 |
+| <a href="#dreptate-și-respect-în-europa-pentru-toți">Dreptate și Respect în Europa Pentru Toți</a> | 0 | 0 | 0 |0 | 0 | 0 |
+| <a href="#partidul-naționalist-reformarea-româniei">Partidul Naționalist Reformarea României</a> | 0 | 0 | 0 |0 | 0–17 | 0–19 |
 | <a href="#parties-of-ethnic-minorities">Parties of ethnic minorities</a> | 19 | 19 | 19 |19 | 19 | 19 |
 
 ### Partidul Social Democrat
@@ -256,56 +295,53 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 56 | 0% | 100% |  |
-| 57 | 0% | 99.9% |  |
+| 57 | 0.1% | 99.9% |  |
 | 58 | 0.1% | 99.9% |  |
 | 59 | 0.3% | 99.8% |  |
-| 60 | 0.3% | 99.5% |  |
-| 61 | 0.6% | 99.2% |  |
-| 62 | 0.4% | 98.7% |  |
-| 63 | 1.1% | 98% |  |
-| 64 | 1.5% | 97% |  |
-| 65 | 1.0% | 96% |  |
-| 66 | 3% | 95% |  |
-| 67 | 2% | 91% |  |
-| 68 | 2% | 89% |  |
-| 69 | 2% | 87% |  |
-| 70 | 3% | 85% |  |
-| 71 | 2% | 83% |  |
+| 60 | 0.2% | 99.5% |  |
+| 61 | 1.0% | 99.3% |  |
+| 62 | 0.6% | 98% |  |
+| 63 | 1.3% | 98% |  |
+| 64 | 1.3% | 96% |  |
+| 65 | 1.4% | 95% |  |
+| 66 | 1.3% | 94% |  |
+| 67 | 3% | 92% |  |
+| 68 | 1.4% | 90% |  |
+| 69 | 2% | 88% |  |
+| 70 | 2% | 86% |  |
+| 71 | 3% | 84% |  |
 | 72 | 2% | 81% |  |
-| 73 | 0.7% | 79% |  |
-| 74 | 1.0% | 78% |  |
-| 75 | 0.8% | 77% |  |
-| 76 | 1.0% | 76% |  |
+| 73 | 0.6% | 79% |  |
+| 74 | 0.8% | 79% |  |
+| 75 | 1.2% | 78% |  |
+| 76 | 1.4% | 77% |  |
 | 77 | 1.0% | 75% |  |
-| 78 | 0.8% | 74% |  |
-| 79 | 1.3% | 74% |  |
-| 80 | 2% | 72% |  |
-| 81 | 2% | 70% |  |
-| 82 | 3% | 68% |  |
-| 83 | 3% | 65% |  |
-| 84 | 4% | 62% |  |
-| 85 | 5% | 58% |  |
-| 86 | 5% | 53% | Last Result, Median |
-| 87 | 6% | 48% |  |
-| 88 | 5% | 42% |  |
-| 89 | 5% | 37% |  |
-| 90 | 5% | 32% |  |
-| 91 | 5% | 26% |  |
-| 92 | 5% | 21% |  |
-| 93 | 4% | 17% |  |
-| 94 | 3% | 13% |  |
-| 95 | 3% | 10% |  |
-| 96 | 2% | 7% |  |
-| 97 | 1.4% | 5% |  |
-| 98 | 1.1% | 3% |  |
-| 99 | 0.8% | 2% |  |
-| 100 | 0.6% | 2% |  |
-| 101 | 0.4% | 0.9% |  |
-| 102 | 0.2% | 0.5% |  |
-| 103 | 0.1% | 0.3% |  |
-| 104 | 0.1% | 0.2% |  |
-| 105 | 0% | 0.1% |  |
-| 106 | 0% | 0% |  |
+| 78 | 1.2% | 74% |  |
+| 79 | 1.5% | 73% |  |
+| 80 | 4% | 72% |  |
+| 81 | 3% | 68% |  |
+| 82 | 3% | 65% |  |
+| 83 | 5% | 62% |  |
+| 84 | 5% | 57% |  |
+| 85 | 6% | 52% | Median |
+| 86 | 5% | 46% | Last Result |
+| 87 | 8% | 41% |  |
+| 88 | 6% | 33% |  |
+| 89 | 6% | 27% |  |
+| 90 | 7% | 22% |  |
+| 91 | 2% | 15% |  |
+| 92 | 2% | 12% |  |
+| 93 | 5% | 10% |  |
+| 94 | 2% | 5% |  |
+| 95 | 0.7% | 3% |  |
+| 96 | 0.9% | 3% |  |
+| 97 | 0.9% | 2% |  |
+| 98 | 0.3% | 0.8% |  |
+| 99 | 0.2% | 0.5% |  |
+| 100 | 0.1% | 0.3% |  |
+| 101 | 0.1% | 0.1% |  |
+| 102 | 0% | 0.1% |  |
+| 103 | 0% | 0% |  |
 
 ### Alianța pentru Unirea Românilor
 
@@ -355,46 +391,44 @@ Only polls for which at least the sample size has been published are included in
 | 100 | 0% | 100% |  |
 | 101 | 0% | 100% |  |
 | 102 | 0% | 100% |  |
-| 103 | 0% | 100% |  |
+| 103 | 0% | 99.9% |  |
 | 104 | 0.1% | 99.9% |  |
-| 105 | 0.1% | 99.9% |  |
-| 106 | 0.2% | 99.8% |  |
-| 107 | 0.3% | 99.6% |  |
-| 108 | 0.4% | 99.4% |  |
-| 109 | 0.6% | 99.0% |  |
+| 105 | 0.1% | 99.8% |  |
+| 106 | 0.2% | 99.7% |  |
+| 107 | 0.3% | 99.5% |  |
+| 108 | 0.8% | 99.3% |  |
+| 109 | 0.8% | 98% |  |
 | 110 | 0.8% | 98% |  |
-| 111 | 1.4% | 98% |  |
-| 112 | 2% | 96% |  |
-| 113 | 2% | 95% |  |
-| 114 | 3% | 92% |  |
-| 115 | 4% | 89% |  |
-| 116 | 5% | 85% |  |
-| 117 | 5% | 79% |  |
-| 118 | 7% | 74% |  |
-| 119 | 8% | 67% |  |
-| 120 | 6% | 59% |  |
-| 121 | 7% | 52% | Median |
-| 122 | 6% | 45% |  |
-| 123 | 5% | 39% |  |
-| 124 | 5% | 35% |  |
-| 125 | 5% | 30% |  |
-| 126 | 4% | 24% |  |
-| 127 | 4% | 20% |  |
-| 128 | 3% | 16% |  |
-| 129 | 2% | 13% |  |
-| 130 | 3% | 12% |  |
-| 131 | 4% | 9% |  |
-| 132 | 2% | 6% |  |
-| 133 | 2% | 4% |  |
-| 134 | 0.9% | 2% |  |
-| 135 | 0.2% | 1.5% |  |
-| 136 | 0.3% | 1.3% |  |
-| 137 | 0.4% | 1.0% |  |
-| 138 | 0.3% | 0.5% |  |
-| 139 | 0.1% | 0.3% |  |
-| 140 | 0.1% | 0.1% |  |
-| 141 | 0% | 0.1% |  |
-| 142 | 0% | 0% |  |
+| 111 | 1.5% | 97% |  |
+| 112 | 2% | 95% |  |
+| 113 | 3% | 93% |  |
+| 114 | 3% | 91% |  |
+| 115 | 4% | 88% |  |
+| 116 | 5% | 83% |  |
+| 117 | 5% | 78% |  |
+| 118 | 5% | 73% |  |
+| 119 | 7% | 69% |  |
+| 120 | 8% | 62% |  |
+| 121 | 9% | 54% | Median |
+| 122 | 9% | 45% |  |
+| 123 | 5% | 37% |  |
+| 124 | 5% | 31% |  |
+| 125 | 5% | 26% |  |
+| 126 | 6% | 21% |  |
+| 127 | 3% | 15% |  |
+| 128 | 2% | 12% |  |
+| 129 | 2% | 10% |  |
+| 130 | 0.9% | 8% |  |
+| 131 | 1.1% | 7% |  |
+| 132 | 0.8% | 6% |  |
+| 133 | 1.4% | 5% |  |
+| 134 | 1.2% | 4% |  |
+| 135 | 0.4% | 3% |  |
+| 136 | 0.6% | 2% |  |
+| 137 | 1.0% | 2% |  |
+| 138 | 0.5% | 0.6% |  |
+| 139 | 0.1% | 0.1% |  |
+| 140 | 0% | 0% |  |
 
 ### Partidul Național Liberal
 
@@ -404,41 +438,40 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 40 | 0% | 100% |  |
-| 41 | 0.1% | 99.9% |  |
-| 42 | 0.2% | 99.9% |  |
-| 43 | 0.3% | 99.7% |  |
-| 44 | 0.6% | 99.3% |  |
-| 45 | 0.9% | 98.7% |  |
+| 41 | 0.1% | 100% |  |
+| 42 | 0.1% | 99.9% |  |
+| 43 | 0.3% | 99.8% |  |
+| 44 | 0.5% | 99.6% |  |
+| 45 | 0.6% | 99.1% |  |
 | 46 | 2% | 98% |  |
-| 47 | 3% | 96% |  |
-| 48 | 3% | 93% |  |
-| 49 | 5% | 90% | Last Result |
-| 50 | 5% | 85% |  |
-| 51 | 6% | 80% |  |
-| 52 | 7% | 74% |  |
-| 53 | 7% | 66% |  |
-| 54 | 7% | 59% |  |
-| 55 | 6% | 52% | Median |
-| 56 | 6% | 46% |  |
-| 57 | 7% | 40% |  |
-| 58 | 6% | 33% |  |
-| 59 | 4% | 27% |  |
+| 47 | 3% | 97% |  |
+| 48 | 3% | 94% |  |
+| 49 | 4% | 91% | Last Result |
+| 50 | 5% | 86% |  |
+| 51 | 5% | 81% |  |
+| 52 | 6% | 76% |  |
+| 53 | 9% | 70% |  |
+| 54 | 7% | 61% |  |
+| 55 | 6% | 54% | Median |
+| 56 | 7% | 48% |  |
+| 57 | 7% | 41% |  |
+| 58 | 4% | 33% |  |
+| 59 | 6% | 29% |  |
 | 60 | 4% | 23% |  |
 | 61 | 4% | 20% |  |
 | 62 | 3% | 16% |  |
-| 63 | 4% | 13% |  |
-| 64 | 2% | 9% |  |
-| 65 | 1.4% | 7% |  |
-| 66 | 2% | 5% |  |
-| 67 | 1.2% | 4% |  |
-| 68 | 1.0% | 3% |  |
-| 69 | 0.8% | 2% |  |
-| 70 | 0.3% | 0.7% |  |
-| 71 | 0.2% | 0.5% |  |
-| 72 | 0.1% | 0.3% |  |
+| 63 | 2% | 13% |  |
+| 64 | 2% | 11% |  |
+| 65 | 2% | 9% |  |
+| 66 | 2% | 6% |  |
+| 67 | 1.4% | 5% |  |
+| 68 | 1.3% | 3% |  |
+| 69 | 1.2% | 2% |  |
+| 70 | 0.2% | 0.9% |  |
+| 71 | 0.3% | 0.6% |  |
+| 72 | 0.1% | 0.4% |  |
 | 73 | 0.1% | 0.2% |  |
-| 74 | 0.1% | 0.1% |  |
+| 74 | 0.1% | 0.2% |  |
 | 75 | 0% | 0.1% |  |
 | 76 | 0% | 0% |  |
 
@@ -450,35 +483,31 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 20 | 0.1% | 100% |  |
-| 21 | 0.2% | 99.9% |  |
-| 22 | 0.4% | 99.7% |  |
-| 23 | 0.9% | 99.3% |  |
-| 24 | 2% | 98% |  |
-| 25 | 2% | 97% |  |
-| 26 | 3% | 94% |  |
-| 27 | 4% | 92% |  |
-| 28 | 4% | 88% |  |
-| 29 | 4% | 84% |  |
-| 30 | 4% | 80% |  |
-| 31 | 4% | 76% |  |
-| 32 | 5% | 72% |  |
-| 33 | 5% | 67% |  |
-| 34 | 5% | 63% |  |
-| 35 | 5% | 57% |  |
-| 36 | 6% | 53% | Median |
-| 37 | 5% | 47% |  |
-| 38 | 8% | 42% |  |
-| 39 | 6% | 34% |  |
-| 40 | 6% | 28% | Last Result |
-| 41 | 5% | 23% |  |
-| 42 | 5% | 17% |  |
-| 43 | 4% | 13% |  |
-| 44 | 3% | 8% |  |
+| 24 | 0.1% | 100% |  |
+| 25 | 0.3% | 99.9% |  |
+| 26 | 0.7% | 99.6% |  |
+| 27 | 0.7% | 98.9% |  |
+| 28 | 2% | 98% |  |
+| 29 | 2% | 96% |  |
+| 30 | 6% | 94% |  |
+| 31 | 5% | 88% |  |
+| 32 | 6% | 83% |  |
+| 33 | 7% | 77% |  |
+| 34 | 7% | 69% |  |
+| 35 | 9% | 63% |  |
+| 36 | 7% | 53% | Median |
+| 37 | 5% | 46% |  |
+| 38 | 7% | 41% |  |
+| 39 | 7% | 34% |  |
+| 40 | 5% | 27% | Last Result |
+| 41 | 6% | 22% |  |
+| 42 | 4% | 16% |  |
+| 43 | 5% | 12% |  |
+| 44 | 3% | 7% |  |
 | 45 | 2% | 5% |  |
 | 46 | 1.4% | 3% |  |
-| 47 | 0.8% | 2% |  |
-| 48 | 0.6% | 1.0% |  |
+| 47 | 0.6% | 2% |  |
+| 48 | 0.5% | 1.0% |  |
 | 49 | 0.2% | 0.4% |  |
 | 50 | 0.1% | 0.2% |  |
 | 51 | 0.1% | 0.1% |  |
@@ -492,26 +521,26 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 98.8% | 100% | Median |
-| 1 | 0% | 1.2% |  |
-| 2 | 0% | 1.2% |  |
-| 3 | 0% | 1.2% |  |
-| 4 | 0% | 1.2% |  |
-| 5 | 0% | 1.2% |  |
-| 6 | 0% | 1.2% |  |
-| 7 | 0% | 1.2% |  |
-| 8 | 0% | 1.2% |  |
-| 9 | 0% | 1.2% |  |
-| 10 | 0% | 1.2% |  |
-| 11 | 0% | 1.2% |  |
-| 12 | 0% | 1.2% |  |
-| 13 | 0% | 1.2% |  |
-| 14 | 0% | 1.2% |  |
-| 15 | 0% | 1.2% |  |
-| 16 | 0.4% | 1.2% |  |
-| 17 | 0.5% | 0.8% |  |
-| 18 | 0.2% | 0.3% |  |
-| 19 | 0.1% | 0.1% |  |
+| 0 | 98% | 100% | Median |
+| 1 | 0% | 2% |  |
+| 2 | 0% | 2% |  |
+| 3 | 0% | 2% |  |
+| 4 | 0% | 2% |  |
+| 5 | 0% | 2% |  |
+| 6 | 0% | 2% |  |
+| 7 | 0% | 2% |  |
+| 8 | 0% | 2% |  |
+| 9 | 0% | 2% |  |
+| 10 | 0% | 2% |  |
+| 11 | 0% | 2% |  |
+| 12 | 0% | 2% |  |
+| 13 | 0% | 2% |  |
+| 14 | 0% | 2% |  |
+| 15 | 0% | 2% |  |
+| 16 | 0.2% | 2% |  |
+| 17 | 0.7% | 1.3% |  |
+| 18 | 0.4% | 0.6% |  |
+| 19 | 0.2% | 0.2% |  |
 | 20 | 0% | 0% |  |
 | 21 | 0% | 0% |  |
 | 22 | 0% | 0% |  |
@@ -566,23 +595,24 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 8 | 0.1% | 100% |  |
 | 9 | 0.4% | 99.9% |  |
-| 10 | 1.3% | 99.5% |  |
+| 10 | 1.1% | 99.5% |  |
 | 11 | 3% | 98% |  |
-| 12 | 7% | 95% |  |
-| 13 | 10% | 88% |  |
-| 14 | 14% | 79% |  |
-| 15 | 14% | 65% |  |
-| 16 | 13% | 51% | Median |
-| 17 | 12% | 38% |  |
-| 18 | 10% | 26% |  |
-| 19 | 7% | 16% |  |
-| 20 | 5% | 9% |  |
-| 21 | 3% | 5% |  |
-| 22 | 1.2% | 2% | Last Result |
-| 23 | 0.6% | 0.9% |  |
-| 24 | 0.2% | 0.3% |  |
-| 25 | 0.1% | 0.1% |  |
-| 26 | 0% | 0% |  |
+| 12 | 6% | 96% |  |
+| 13 | 9% | 90% |  |
+| 14 | 13% | 81% |  |
+| 15 | 11% | 67% |  |
+| 16 | 16% | 56% | Median |
+| 17 | 10% | 40% |  |
+| 18 | 11% | 30% |  |
+| 19 | 7% | 19% |  |
+| 20 | 5% | 12% |  |
+| 21 | 3% | 7% |  |
+| 22 | 2% | 3% | Last Result |
+| 23 | 0.7% | 1.3% |  |
+| 24 | 0.4% | 0.6% |  |
+| 25 | 0.1% | 0.2% |  |
+| 26 | 0% | 0.1% |  |
+| 27 | 0% | 0% |  |
 
 ### Sănătate, Educație, Natură, Sustenabilitate
 
@@ -592,28 +622,7 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 98% | 100% | Last Result, Median |
-| 1 | 0% | 2% |  |
-| 2 | 0% | 2% |  |
-| 3 | 0% | 2% |  |
-| 4 | 0% | 2% |  |
-| 5 | 0% | 2% |  |
-| 6 | 0% | 2% |  |
-| 7 | 0% | 2% |  |
-| 8 | 0% | 2% |  |
-| 9 | 0% | 2% |  |
-| 10 | 0% | 2% |  |
-| 11 | 0% | 2% |  |
-| 12 | 0% | 2% |  |
-| 13 | 0% | 2% |  |
-| 14 | 0% | 2% |  |
-| 15 | 0% | 2% |  |
-| 16 | 0.5% | 2% |  |
-| 17 | 0.8% | 1.3% |  |
-| 18 | 0.3% | 0.5% |  |
-| 19 | 0.1% | 0.2% |  |
-| 20 | 0% | 0.1% |  |
-| 21 | 0% | 0% |  |
+| 0 | 100% | 100% | Last Result, Median |
 
 ### Forța Dreptei
 
@@ -637,11 +646,50 @@ Only polls for which at least the sample size has been published are included in
 
 ![Graph with seats probability mass function not yet produced](average-seats-pmf-reînnoimproiectuleuropeanalromâniei.png "Seats Probability Mass Function")
 
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 100% | 100% | Last Result, Median |
+
 ### Dreptate și Respect în Europa Pentru Toți
 
 *For a full overview of the results for this party, see the [Dreptate și Respect în Europa Pentru Toți](party-dreptateșirespectîneuropapentrutoți.html) page.*
 
 ![Graph with seats probability mass function not yet produced](average-seats-pmf-dreptateșirespectîneuropapentrutoți.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 100% | 100% | Last Result, Median |
+
+### Partidul Naționalist Reformarea României
+
+*For a full overview of the results for this party, see the [Partidul Naționalist Reformarea României](party-partidulnaționalistreformarearomâniei.html) page.*
+
+![Graph with seats probability mass function not yet produced](average-seats-pmf-partidulnaționalistreformarearomâniei.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 95% | 100% | Last Result, Median |
+| 1 | 0% | 5% |  |
+| 2 | 0% | 5% |  |
+| 3 | 0% | 5% |  |
+| 4 | 0% | 5% |  |
+| 5 | 0% | 5% |  |
+| 6 | 0% | 5% |  |
+| 7 | 0% | 5% |  |
+| 8 | 0% | 5% |  |
+| 9 | 0% | 5% |  |
+| 10 | 0% | 5% |  |
+| 11 | 0% | 5% |  |
+| 12 | 0% | 5% |  |
+| 13 | 0% | 5% |  |
+| 14 | 0% | 5% |  |
+| 15 | 0% | 5% |  |
+| 16 | 0% | 5% |  |
+| 17 | 3% | 5% |  |
+| 18 | 1.2% | 2% |  |
+| 19 | 0.6% | 0.9% |  |
+| 20 | 0.2% | 0.2% |  |
+| 21 | 0% | 0% |  |
 
 ### Parties of ethnic minorities
 
@@ -662,21 +710,21 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 216 | 210 | 100% | 200–216 | 198–218 | 196–220 | 191–223 |
-| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség | 197 | 191 | 100% | 181–197 | 179–199 | 177–201 | 172–204 |
-| Partidul Social Democrat – Partidul Național Liberal – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 176 | 173 | 80% | 162–186 | 160–188 | 158–191 | 153–194 |
-| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România | 175 | 175 | 92% | 167–182 | 163–184 | 161–186 | 156–189 |
-| Partidul Social Democrat – Partidul Național Liberal – Romániai Magyar Demokrata Szövetség | 157 | 154 | 13% | 143–167 | 141–169 | 139–172 | 134–175 |
-| Partidul Social Democrat – Partidul Național Liberal | 135 | 139 | 0% | 129–150 | 125–152 | 124–154 | 118–158 |
-| Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 130 | 125 | 0% | 116–136 | 114–140 | 113–142 | 109–146 |
-| Alianța pentru Unirea Românilor | 63 | 121 | 0% | 114–130 | 112–132 | 111–133 | 107–138 |
-| Partidul Social Democrat – Uniunea Salvați România | 126 | 120 | 0% | 106–129 | 103–131 | 101–133 | 96–137 |
-| Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség | 111 | 106 | 0% | 97–117 | 95–121 | 94–123 | 90–127 |
-| Partidul Național Liberal – Uniunea Salvați România | 89 | 90 | 0% | 80–102 | 79–105 | 77–108 | 74–111 |
-| Partidul Național Liberal – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 90 | 90 | 0% | 82–98 | 81–101 | 79–102 | 76–106 |
-| Partidul Social Democrat | 86 | 86 | 0% | 67–94 | 65–96 | 63–98 | 60–102 |
-| Partidul Național Liberal – Romániai Magyar Demokrata Szövetség | 71 | 71 | 0% | 63–79 | 62–82 | 60–83 | 57–87 |
-| Partidul Național Liberal | 49 | 55 | 0% | 48–63 | 47–66 | 46–68 | 43–70 |
+| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 216 | 210 | 100% | 202–217 | 197–219 | 194–221 | 190–223 |
+| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség | 197 | 191 | 100% | 183–198 | 178–200 | 175–202 | 171–204 |
+| Partidul Social Democrat – Partidul Național Liberal – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 176 | 173 | 83% | 163–183 | 160–186 | 156–188 | 152–192 |
+| Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România | 175 | 175 | 90% | 166–182 | 162–184 | 160–186 | 154–189 |
+| Partidul Social Democrat – Partidul Național Liberal – Romániai Magyar Demokrata Szövetség | 157 | 154 | 8% | 144–164 | 141–167 | 137–169 | 133–173 |
+| Partidul Social Democrat – Partidul Național Liberal | 135 | 138 | 0% | 129–147 | 125–149 | 122–151 | 117–155 |
+| Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 130 | 126 | 0% | 119–138 | 118–140 | 116–143 | 112–146 |
+| Alianța pentru Unirea Românilor | 63 | 121 | 0% | 114–128 | 112–133 | 110–135 | 107–138 |
+| Partidul Social Democrat – Uniunea Salvați România | 126 | 120 | 0% | 106–128 | 103–131 | 100–133 | 96–136 |
+| Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség | 111 | 107 | 0% | 100–119 | 99–121 | 97–124 | 93–127 |
+| Partidul Național Liberal – Uniunea Salvați România | 89 | 91 | 0% | 83–103 | 82–105 | 80–108 | 77–111 |
+| Partidul Național Liberal – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities | 90 | 91 | 0% | 82–100 | 81–102 | 79–104 | 77–107 |
+| Partidul Social Democrat | 86 | 85 | 0% | 67–93 | 65–93 | 63–96 | 59–98 |
+| Partidul Național Liberal – Romániai Magyar Demokrata Szövetség | 71 | 72 | 0% | 63–81 | 62–83 | 60–85 | 58–88 |
+| Partidul Național Liberal | 49 | 55 | 0% | 49–64 | 47–66 | 46–68 | 44–71 |
 
 ### Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities
 
@@ -684,46 +732,45 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 186 | 0% | 100% |  |
-| 187 | 0.1% | 99.9% |  |
-| 188 | 0% | 99.9% |  |
-| 189 | 0.1% | 99.8% |  |
-| 190 | 0.3% | 99.8% |  |
-| 191 | 0.3% | 99.5% |  |
-| 192 | 0.2% | 99.2% |  |
-| 193 | 0.4% | 99.0% |  |
-| 194 | 0.5% | 98.6% |  |
-| 195 | 0.4% | 98% |  |
-| 196 | 0.4% | 98% |  |
-| 197 | 1.1% | 97% |  |
-| 198 | 2% | 96% |  |
-| 199 | 2% | 94% |  |
-| 200 | 4% | 92% |  |
-| 201 | 3% | 89% |  |
-| 202 | 2% | 86% |  |
-| 203 | 3% | 84% |  |
-| 204 | 4% | 81% |  |
-| 205 | 4% | 77% |  |
-| 206 | 5% | 73% |  |
-| 207 | 5% | 68% |  |
-| 208 | 5% | 63% |  |
-| 209 | 6% | 58% |  |
-| 210 | 7% | 53% |  |
-| 211 | 6% | 45% |  |
-| 212 | 8% | 39% | Median |
-| 213 | 7% | 31% |  |
-| 214 | 5% | 24% |  |
-| 215 | 5% | 19% |  |
-| 216 | 4% | 14% | Last Result |
-| 217 | 3% | 10% |  |
-| 218 | 2% | 7% |  |
-| 219 | 1.5% | 5% |  |
-| 220 | 1.1% | 3% |  |
-| 221 | 0.7% | 2% |  |
-| 222 | 0.5% | 1.2% |  |
-| 223 | 0.3% | 0.7% |  |
-| 224 | 0.2% | 0.4% |  |
-| 225 | 0.1% | 0.2% |  |
+| 187 | 0.1% | 100% |  |
+| 188 | 0.1% | 99.9% |  |
+| 189 | 0.2% | 99.8% |  |
+| 190 | 0.3% | 99.6% |  |
+| 191 | 0.4% | 99.3% |  |
+| 192 | 0.1% | 98.9% |  |
+| 193 | 0.5% | 98.8% |  |
+| 194 | 1.0% | 98% |  |
+| 195 | 0.7% | 97% |  |
+| 196 | 0.5% | 97% |  |
+| 197 | 1.4% | 96% |  |
+| 198 | 2% | 95% |  |
+| 199 | 0.9% | 93% |  |
+| 200 | 1.2% | 92% |  |
+| 201 | 1.0% | 91% |  |
+| 202 | 2% | 90% |  |
+| 203 | 2% | 88% |  |
+| 204 | 3% | 86% |  |
+| 205 | 6% | 83% |  |
+| 206 | 5% | 77% |  |
+| 207 | 5% | 72% |  |
+| 208 | 5% | 67% |  |
+| 209 | 8% | 62% |  |
+| 210 | 9% | 53% |  |
+| 211 | 8% | 45% | Median |
+| 212 | 7% | 36% |  |
+| 213 | 4% | 30% |  |
+| 214 | 5% | 25% |  |
+| 215 | 5% | 20% |  |
+| 216 | 4% | 15% | Last Result |
+| 217 | 3% | 11% |  |
+| 218 | 2% | 8% |  |
+| 219 | 2% | 6% |  |
+| 220 | 1.3% | 4% |  |
+| 221 | 0.8% | 3% |  |
+| 222 | 0.7% | 2% |  |
+| 223 | 0.6% | 1.1% |  |
+| 224 | 0.2% | 0.5% |  |
+| 225 | 0.1% | 0.3% |  |
 | 226 | 0.1% | 0.1% |  |
 | 227 | 0% | 0.1% |  |
 | 228 | 0% | 0% |  |
@@ -734,46 +781,45 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 167 | 0% | 100% |  |
-| 168 | 0.1% | 99.9% |  |
-| 169 | 0% | 99.9% |  |
-| 170 | 0.1% | 99.8% |  |
-| 171 | 0.3% | 99.8% |  |
-| 172 | 0.3% | 99.5% |  |
-| 173 | 0.2% | 99.2% |  |
-| 174 | 0.4% | 99.0% |  |
-| 175 | 0.5% | 98.6% |  |
-| 176 | 0.4% | 98% |  |
-| 177 | 0.4% | 98% |  |
-| 178 | 1.1% | 97% |  |
-| 179 | 2% | 96% |  |
-| 180 | 2% | 94% |  |
-| 181 | 4% | 92% |  |
-| 182 | 3% | 89% |  |
-| 183 | 2% | 86% |  |
-| 184 | 3% | 84% |  |
-| 185 | 4% | 81% |  |
-| 186 | 4% | 77% |  |
-| 187 | 5% | 73% |  |
-| 188 | 5% | 68% |  |
-| 189 | 5% | 63% |  |
-| 190 | 6% | 58% |  |
-| 191 | 7% | 53% |  |
-| 192 | 6% | 45% |  |
-| 193 | 8% | 39% | Median |
-| 194 | 7% | 31% |  |
-| 195 | 5% | 24% |  |
-| 196 | 5% | 19% |  |
-| 197 | 4% | 14% | Last Result |
-| 198 | 3% | 10% |  |
-| 199 | 2% | 7% |  |
-| 200 | 1.5% | 5% |  |
-| 201 | 1.1% | 3% |  |
-| 202 | 0.7% | 2% |  |
-| 203 | 0.5% | 1.2% |  |
-| 204 | 0.3% | 0.7% |  |
-| 205 | 0.2% | 0.4% |  |
-| 206 | 0.1% | 0.2% |  |
+| 168 | 0.1% | 100% |  |
+| 169 | 0.1% | 99.9% |  |
+| 170 | 0.2% | 99.8% |  |
+| 171 | 0.3% | 99.6% |  |
+| 172 | 0.4% | 99.3% |  |
+| 173 | 0.1% | 98.9% |  |
+| 174 | 0.5% | 98.8% |  |
+| 175 | 1.0% | 98% |  |
+| 176 | 0.7% | 97% |  |
+| 177 | 0.5% | 97% |  |
+| 178 | 1.4% | 96% |  |
+| 179 | 2% | 95% |  |
+| 180 | 0.9% | 93% |  |
+| 181 | 1.2% | 92% |  |
+| 182 | 1.0% | 91% |  |
+| 183 | 2% | 90% |  |
+| 184 | 2% | 88% |  |
+| 185 | 3% | 86% |  |
+| 186 | 6% | 83% |  |
+| 187 | 5% | 77% |  |
+| 188 | 5% | 72% |  |
+| 189 | 5% | 67% |  |
+| 190 | 8% | 62% |  |
+| 191 | 9% | 53% |  |
+| 192 | 8% | 45% | Median |
+| 193 | 7% | 36% |  |
+| 194 | 4% | 30% |  |
+| 195 | 5% | 25% |  |
+| 196 | 5% | 20% |  |
+| 197 | 4% | 15% | Last Result |
+| 198 | 3% | 11% |  |
+| 199 | 2% | 8% |  |
+| 200 | 2% | 6% |  |
+| 201 | 1.3% | 4% |  |
+| 202 | 0.8% | 3% |  |
+| 203 | 0.7% | 2% |  |
+| 204 | 0.6% | 1.1% |  |
+| 205 | 0.2% | 0.5% |  |
+| 206 | 0.1% | 0.3% |  |
 | 207 | 0.1% | 0.1% |  |
 | 208 | 0% | 0.1% |  |
 | 209 | 0% | 0% |  |
@@ -784,58 +830,55 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 148 | 0% | 100% |  |
-| 149 | 0% | 99.9% |  |
-| 150 | 0% | 99.9% |  |
-| 151 | 0.1% | 99.8% |  |
-| 152 | 0.2% | 99.7% |  |
-| 153 | 0.2% | 99.5% |  |
-| 154 | 0.2% | 99.3% |  |
-| 155 | 0.6% | 99.1% |  |
-| 156 | 0.3% | 98.5% |  |
-| 157 | 0.6% | 98% |  |
-| 158 | 0.7% | 98% |  |
-| 159 | 1.2% | 97% |  |
-| 160 | 2% | 96% |  |
-| 161 | 2% | 94% |  |
-| 162 | 4% | 92% |  |
-| 163 | 3% | 88% |  |
-| 164 | 3% | 85% |  |
-| 165 | 3% | 83% |  |
-| 166 | 4% | 80% | Majority |
-| 167 | 3% | 76% |  |
-| 168 | 4% | 73% |  |
-| 169 | 4% | 69% |  |
-| 170 | 3% | 65% |  |
-| 171 | 5% | 62% |  |
-| 172 | 4% | 57% |  |
-| 173 | 4% | 53% |  |
-| 174 | 4% | 49% |  |
-| 175 | 4% | 45% |  |
-| 176 | 4% | 41% | Last Result, Median |
-| 177 | 4% | 38% |  |
-| 178 | 3% | 34% |  |
-| 179 | 3% | 31% |  |
-| 180 | 3% | 28% |  |
-| 181 | 3% | 24% |  |
-| 182 | 3% | 21% |  |
-| 183 | 3% | 18% |  |
-| 184 | 3% | 16% |  |
-| 185 | 2% | 13% |  |
-| 186 | 2% | 11% |  |
-| 187 | 2% | 8% |  |
-| 188 | 2% | 6% |  |
-| 189 | 1.4% | 5% |  |
-| 190 | 0.9% | 4% |  |
-| 191 | 0.9% | 3% |  |
-| 192 | 0.6% | 2% |  |
-| 193 | 0.3% | 1.1% |  |
-| 194 | 0.3% | 0.7% |  |
-| 195 | 0.2% | 0.4% |  |
-| 196 | 0.1% | 0.3% |  |
-| 197 | 0.1% | 0.2% |  |
-| 198 | 0% | 0.1% |  |
-| 199 | 0% | 0% |  |
+| 149 | 0.1% | 100% |  |
+| 150 | 0.1% | 99.9% |  |
+| 151 | 0.3% | 99.8% |  |
+| 152 | 0.3% | 99.5% |  |
+| 153 | 0.4% | 99.2% |  |
+| 154 | 0.1% | 98.8% |  |
+| 155 | 1.2% | 98.7% |  |
+| 156 | 0.3% | 98% |  |
+| 157 | 0.3% | 97% |  |
+| 158 | 1.0% | 97% |  |
+| 159 | 0.7% | 96% |  |
+| 160 | 1.0% | 95% |  |
+| 161 | 1.4% | 94% |  |
+| 162 | 2% | 93% |  |
+| 163 | 3% | 91% |  |
+| 164 | 3% | 88% |  |
+| 165 | 3% | 86% |  |
+| 166 | 4% | 83% | Majority |
+| 167 | 3% | 79% |  |
+| 168 | 4% | 76% |  |
+| 169 | 6% | 72% |  |
+| 170 | 4% | 67% |  |
+| 171 | 6% | 63% |  |
+| 172 | 5% | 57% |  |
+| 173 | 6% | 52% |  |
+| 174 | 4% | 47% |  |
+| 175 | 3% | 43% | Median |
+| 176 | 6% | 40% | Last Result |
+| 177 | 5% | 34% |  |
+| 178 | 3% | 29% |  |
+| 179 | 4% | 26% |  |
+| 180 | 3% | 21% |  |
+| 181 | 3% | 18% |  |
+| 182 | 3% | 15% |  |
+| 183 | 3% | 12% |  |
+| 184 | 2% | 9% |  |
+| 185 | 2% | 8% |  |
+| 186 | 2% | 6% |  |
+| 187 | 1.3% | 4% |  |
+| 188 | 0.9% | 3% |  |
+| 189 | 0.7% | 2% |  |
+| 190 | 0.4% | 1.3% |  |
+| 191 | 0.3% | 0.9% |  |
+| 192 | 0.2% | 0.6% |  |
+| 193 | 0.2% | 0.4% |  |
+| 194 | 0.1% | 0.2% |  |
+| 195 | 0.1% | 0.1% |  |
+| 196 | 0% | 0.1% |  |
+| 197 | 0% | 0% |  |
 
 ### Partidul Social Democrat – Partidul Național Liberal – Uniunea Salvați România
 
@@ -843,46 +886,46 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 153 | 0.2% | 100% |  |
-| 154 | 0.1% | 99.8% |  |
-| 155 | 0.1% | 99.7% |  |
-| 156 | 0.1% | 99.6% |  |
-| 157 | 0.2% | 99.5% |  |
-| 158 | 0.3% | 99.3% |  |
-| 159 | 0.6% | 99.0% |  |
-| 160 | 0.4% | 98% |  |
-| 161 | 1.0% | 98% |  |
-| 162 | 1.4% | 97% |  |
-| 163 | 1.4% | 96% |  |
-| 164 | 1.0% | 94% |  |
-| 165 | 2% | 93% |  |
-| 166 | 1.4% | 92% | Majority |
-| 167 | 6% | 90% |  |
-| 168 | 4% | 84% |  |
-| 169 | 3% | 79% |  |
-| 170 | 4% | 76% |  |
-| 171 | 5% | 72% |  |
-| 172 | 6% | 68% |  |
-| 173 | 5% | 62% |  |
-| 174 | 4% | 58% |  |
-| 175 | 6% | 54% | Last Result |
-| 176 | 6% | 47% |  |
-| 177 | 8% | 42% | Median |
-| 178 | 7% | 34% |  |
-| 179 | 6% | 27% |  |
-| 180 | 6% | 22% |  |
-| 181 | 5% | 16% |  |
-| 182 | 3% | 11% |  |
-| 183 | 3% | 8% |  |
-| 184 | 1.5% | 5% |  |
-| 185 | 1.0% | 4% |  |
-| 186 | 0.8% | 3% |  |
+| 153 | 0.3% | 100% |  |
+| 154 | 0.2% | 99.7% |  |
+| 155 | 0% | 99.5% |  |
+| 156 | 0.3% | 99.4% |  |
+| 157 | 0.1% | 99.2% |  |
+| 158 | 0.4% | 99.0% |  |
+| 159 | 0.6% | 98.6% |  |
+| 160 | 0.6% | 98% |  |
+| 161 | 2% | 97% |  |
+| 162 | 2% | 95% |  |
+| 163 | 0.8% | 93% |  |
+| 164 | 0.6% | 92% |  |
+| 165 | 2% | 92% |  |
+| 166 | 1.2% | 90% | Majority |
+| 167 | 2% | 89% |  |
+| 168 | 3% | 87% |  |
+| 169 | 2% | 84% |  |
+| 170 | 4% | 82% |  |
+| 171 | 6% | 78% |  |
+| 172 | 6% | 72% |  |
+| 173 | 7% | 66% |  |
+| 174 | 5% | 59% |  |
+| 175 | 8% | 53% | Last Result |
+| 176 | 7% | 45% | Median |
+| 177 | 8% | 38% |  |
+| 178 | 5% | 30% |  |
+| 179 | 4% | 25% |  |
+| 180 | 4% | 21% |  |
+| 181 | 4% | 17% |  |
+| 182 | 3% | 12% |  |
+| 183 | 3% | 9% |  |
+| 184 | 2% | 6% |  |
+| 185 | 1.3% | 4% |  |
+| 186 | 1.2% | 3% |  |
 | 187 | 0.8% | 2% |  |
-| 188 | 0.5% | 1.2% |  |
-| 189 | 0.3% | 0.7% |  |
-| 190 | 0.2% | 0.4% |  |
+| 188 | 0.4% | 1.1% |  |
+| 189 | 0.2% | 0.7% |  |
+| 190 | 0.2% | 0.5% |  |
 | 191 | 0.1% | 0.2% |  |
-| 192 | 0% | 0.1% |  |
+| 192 | 0.1% | 0.1% |  |
 | 193 | 0% | 0.1% |  |
 | 194 | 0% | 0% |  |
 
@@ -892,58 +935,55 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 129 | 0% | 100% |  |
-| 130 | 0% | 99.9% |  |
-| 131 | 0% | 99.9% |  |
-| 132 | 0.1% | 99.8% |  |
-| 133 | 0.2% | 99.7% |  |
-| 134 | 0.2% | 99.5% |  |
-| 135 | 0.2% | 99.3% |  |
-| 136 | 0.6% | 99.1% |  |
-| 137 | 0.3% | 98.5% |  |
-| 138 | 0.6% | 98% |  |
-| 139 | 0.7% | 98% |  |
-| 140 | 1.2% | 97% |  |
-| 141 | 2% | 96% |  |
-| 142 | 2% | 94% |  |
-| 143 | 4% | 92% |  |
-| 144 | 3% | 88% |  |
-| 145 | 3% | 85% |  |
-| 146 | 3% | 83% |  |
-| 147 | 4% | 80% |  |
-| 148 | 3% | 76% |  |
-| 149 | 4% | 73% |  |
-| 150 | 4% | 69% |  |
-| 151 | 3% | 65% |  |
-| 152 | 5% | 62% |  |
-| 153 | 4% | 57% |  |
-| 154 | 4% | 53% |  |
-| 155 | 4% | 49% |  |
-| 156 | 4% | 45% |  |
-| 157 | 4% | 41% | Last Result, Median |
-| 158 | 4% | 38% |  |
-| 159 | 3% | 34% |  |
-| 160 | 3% | 31% |  |
-| 161 | 3% | 28% |  |
-| 162 | 3% | 24% |  |
-| 163 | 3% | 21% |  |
-| 164 | 3% | 18% |  |
-| 165 | 3% | 16% |  |
-| 166 | 2% | 13% | Majority |
-| 167 | 2% | 11% |  |
-| 168 | 2% | 8% |  |
-| 169 | 2% | 6% |  |
-| 170 | 1.4% | 5% |  |
-| 171 | 0.9% | 4% |  |
-| 172 | 0.9% | 3% |  |
-| 173 | 0.6% | 2% |  |
-| 174 | 0.3% | 1.1% |  |
-| 175 | 0.3% | 0.7% |  |
-| 176 | 0.2% | 0.4% |  |
-| 177 | 0.1% | 0.3% |  |
-| 178 | 0.1% | 0.2% |  |
-| 179 | 0% | 0.1% |  |
-| 180 | 0% | 0% |  |
+| 130 | 0.1% | 100% |  |
+| 131 | 0.1% | 99.9% |  |
+| 132 | 0.3% | 99.8% |  |
+| 133 | 0.3% | 99.5% |  |
+| 134 | 0.4% | 99.2% |  |
+| 135 | 0.1% | 98.8% |  |
+| 136 | 1.2% | 98.7% |  |
+| 137 | 0.3% | 98% |  |
+| 138 | 0.3% | 97% |  |
+| 139 | 1.0% | 97% |  |
+| 140 | 0.7% | 96% |  |
+| 141 | 1.0% | 95% |  |
+| 142 | 1.4% | 94% |  |
+| 143 | 2% | 93% |  |
+| 144 | 3% | 91% |  |
+| 145 | 3% | 88% |  |
+| 146 | 3% | 86% |  |
+| 147 | 4% | 83% |  |
+| 148 | 3% | 79% |  |
+| 149 | 4% | 76% |  |
+| 150 | 6% | 72% |  |
+| 151 | 4% | 67% |  |
+| 152 | 6% | 63% |  |
+| 153 | 5% | 57% |  |
+| 154 | 6% | 52% |  |
+| 155 | 4% | 47% |  |
+| 156 | 3% | 43% | Median |
+| 157 | 6% | 40% | Last Result |
+| 158 | 5% | 34% |  |
+| 159 | 3% | 29% |  |
+| 160 | 4% | 26% |  |
+| 161 | 3% | 21% |  |
+| 162 | 3% | 18% |  |
+| 163 | 3% | 15% |  |
+| 164 | 3% | 12% |  |
+| 165 | 2% | 9% |  |
+| 166 | 2% | 8% | Majority |
+| 167 | 2% | 6% |  |
+| 168 | 1.3% | 4% |  |
+| 169 | 0.9% | 3% |  |
+| 170 | 0.7% | 2% |  |
+| 171 | 0.4% | 1.3% |  |
+| 172 | 0.3% | 0.9% |  |
+| 173 | 0.2% | 0.6% |  |
+| 174 | 0.2% | 0.4% |  |
+| 175 | 0.1% | 0.2% |  |
+| 176 | 0.1% | 0.1% |  |
+| 177 | 0% | 0.1% |  |
+| 178 | 0% | 0% |  |
 
 ### Partidul Social Democrat – Partidul Național Liberal
 
@@ -951,55 +991,53 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 115 | 0% | 100% |  |
-| 116 | 0.1% | 99.9% |  |
-| 117 | 0.2% | 99.8% |  |
-| 118 | 0.1% | 99.6% |  |
-| 119 | 0.2% | 99.5% |  |
-| 120 | 0.1% | 99.3% |  |
-| 121 | 0.2% | 99.2% |  |
-| 122 | 0.6% | 99.0% |  |
-| 123 | 0.6% | 98% |  |
-| 124 | 2% | 98% |  |
-| 125 | 0.7% | 96% |  |
-| 126 | 2% | 95% |  |
-| 127 | 0.9% | 93% |  |
+| 114 | 0% | 100% |  |
+| 115 | 0.1% | 99.9% |  |
+| 116 | 0.2% | 99.9% |  |
+| 117 | 0.4% | 99.7% |  |
+| 118 | 0.2% | 99.4% |  |
+| 119 | 0.3% | 99.1% |  |
+| 120 | 0.1% | 98.8% |  |
+| 121 | 0.3% | 98.7% |  |
+| 122 | 1.0% | 98% |  |
+| 123 | 0.7% | 97% |  |
+| 124 | 2% | 97% |  |
+| 125 | 1.0% | 95% |  |
+| 126 | 1.0% | 94% |  |
+| 127 | 1.0% | 93% |  |
 | 128 | 2% | 92% |  |
-| 129 | 4% | 90% |  |
-| 130 | 3% | 86% |  |
-| 131 | 3% | 83% |  |
-| 132 | 3% | 80% |  |
-| 133 | 4% | 77% |  |
-| 134 | 2% | 73% |  |
-| 135 | 4% | 70% | Last Result |
-| 136 | 5% | 67% |  |
-| 137 | 5% | 61% |  |
-| 138 | 5% | 56% |  |
-| 139 | 4% | 52% |  |
-| 140 | 5% | 48% |  |
-| 141 | 6% | 43% | Median |
-| 142 | 4% | 37% |  |
-| 143 | 4% | 33% |  |
-| 144 | 4% | 29% |  |
-| 145 | 4% | 25% |  |
-| 146 | 3% | 21% |  |
-| 147 | 3% | 18% |  |
-| 148 | 3% | 16% |  |
-| 149 | 3% | 13% |  |
-| 150 | 2% | 10% |  |
-| 151 | 2% | 8% |  |
-| 152 | 2% | 6% |  |
-| 153 | 1.2% | 5% |  |
-| 154 | 1.1% | 3% |  |
-| 155 | 0.8% | 2% |  |
-| 156 | 0.5% | 2% |  |
-| 157 | 0.4% | 1.0% |  |
-| 158 | 0.2% | 0.6% |  |
-| 159 | 0.1% | 0.4% |  |
-| 160 | 0.1% | 0.2% |  |
-| 161 | 0.1% | 0.1% |  |
-| 162 | 0% | 0.1% |  |
-| 163 | 0% | 0% |  |
+| 129 | 2% | 90% |  |
+| 130 | 3% | 88% |  |
+| 131 | 3% | 85% |  |
+| 132 | 4% | 83% |  |
+| 133 | 5% | 79% |  |
+| 134 | 4% | 74% |  |
+| 135 | 5% | 70% | Last Result |
+| 136 | 6% | 65% |  |
+| 137 | 5% | 59% |  |
+| 138 | 4% | 54% |  |
+| 139 | 4% | 49% |  |
+| 140 | 7% | 45% | Median |
+| 141 | 5% | 38% |  |
+| 142 | 4% | 33% |  |
+| 143 | 7% | 29% |  |
+| 144 | 4% | 23% |  |
+| 145 | 4% | 19% |  |
+| 146 | 3% | 15% |  |
+| 147 | 2% | 11% |  |
+| 148 | 3% | 10% |  |
+| 149 | 3% | 7% |  |
+| 150 | 1.1% | 5% |  |
+| 151 | 1.1% | 4% |  |
+| 152 | 0.7% | 2% |  |
+| 153 | 0.6% | 2% |  |
+| 154 | 0.3% | 1.1% |  |
+| 155 | 0.3% | 0.8% |  |
+| 156 | 0.2% | 0.5% |  |
+| 157 | 0.1% | 0.3% |  |
+| 158 | 0.1% | 0.1% |  |
+| 159 | 0% | 0.1% |  |
+| 160 | 0% | 0% |  |
 
 ### Partidul Național Liberal – Uniunea Salvați România – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities
 
@@ -1007,50 +1045,47 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 106 | 0% | 100% |  |
-| 107 | 0.1% | 99.9% |  |
-| 108 | 0.2% | 99.8% |  |
-| 109 | 0.2% | 99.7% |  |
-| 110 | 0.4% | 99.5% |  |
-| 111 | 0.6% | 99.1% |  |
-| 112 | 0.9% | 98% |  |
-| 113 | 1.2% | 98% |  |
-| 114 | 2% | 96% |  |
-| 115 | 2% | 95% |  |
-| 116 | 2% | 92% |  |
-| 117 | 3% | 90% |  |
-| 118 | 4% | 86% |  |
-| 119 | 5% | 82% |  |
-| 120 | 4% | 78% |  |
-| 121 | 5% | 73% |  |
-| 122 | 6% | 68% |  |
-| 123 | 6% | 62% |  |
-| 124 | 5% | 57% |  |
-| 125 | 5% | 51% |  |
-| 126 | 6% | 46% | Median |
-| 127 | 4% | 40% |  |
-| 128 | 5% | 36% |  |
-| 129 | 3% | 32% |  |
-| 130 | 3% | 28% | Last Result |
-| 131 | 4% | 25% |  |
-| 132 | 2% | 21% |  |
-| 133 | 2% | 19% |  |
-| 134 | 4% | 17% |  |
-| 135 | 2% | 13% |  |
-| 136 | 1.4% | 11% |  |
-| 137 | 2% | 10% |  |
-| 138 | 2% | 8% |  |
-| 139 | 0.9% | 7% |  |
-| 140 | 1.4% | 6% |  |
-| 141 | 1.3% | 4% |  |
-| 142 | 0.7% | 3% |  |
-| 143 | 1.2% | 2% |  |
-| 144 | 0.3% | 1.1% |  |
-| 145 | 0.2% | 0.8% |  |
-| 146 | 0.3% | 0.6% |  |
-| 147 | 0.1% | 0.3% |  |
-| 148 | 0.1% | 0.3% |  |
-| 149 | 0.1% | 0.1% |  |
+| 109 | 0% | 100% |  |
+| 110 | 0.1% | 99.9% |  |
+| 111 | 0.1% | 99.8% |  |
+| 112 | 0.3% | 99.7% |  |
+| 113 | 0.3% | 99.4% |  |
+| 114 | 0.7% | 99.1% |  |
+| 115 | 0.9% | 98% |  |
+| 116 | 1.0% | 98% |  |
+| 117 | 1.3% | 97% |  |
+| 118 | 4% | 95% |  |
+| 119 | 3% | 92% |  |
+| 120 | 6% | 89% |  |
+| 121 | 5% | 83% |  |
+| 122 | 6% | 77% |  |
+| 123 | 6% | 71% |  |
+| 124 | 6% | 66% |  |
+| 125 | 6% | 60% |  |
+| 126 | 7% | 54% | Median |
+| 127 | 6% | 48% |  |
+| 128 | 5% | 42% |  |
+| 129 | 5% | 37% |  |
+| 130 | 5% | 32% | Last Result |
+| 131 | 4% | 27% |  |
+| 132 | 3% | 24% |  |
+| 133 | 2% | 20% |  |
+| 134 | 2% | 18% |  |
+| 135 | 2% | 16% |  |
+| 136 | 2% | 13% |  |
+| 137 | 2% | 12% |  |
+| 138 | 2% | 10% |  |
+| 139 | 1.2% | 8% |  |
+| 140 | 2% | 7% |  |
+| 141 | 1.3% | 5% |  |
+| 142 | 1.0% | 4% |  |
+| 143 | 1.3% | 3% |  |
+| 144 | 0.4% | 1.3% |  |
+| 145 | 0.1% | 0.9% |  |
+| 146 | 0.4% | 0.8% |  |
+| 147 | 0% | 0.4% |  |
+| 148 | 0.2% | 0.3% |  |
+| 149 | 0.1% | 0.2% |  |
 | 150 | 0% | 0.1% |  |
 | 151 | 0% | 0% |  |
 
@@ -1100,46 +1135,44 @@ Only polls for which at least the sample size has been published are included in
 | 100 | 0% | 100% |  |
 | 101 | 0% | 100% |  |
 | 102 | 0% | 100% |  |
-| 103 | 0% | 100% |  |
+| 103 | 0% | 99.9% |  |
 | 104 | 0.1% | 99.9% |  |
-| 105 | 0.1% | 99.9% |  |
-| 106 | 0.2% | 99.8% |  |
-| 107 | 0.3% | 99.6% |  |
-| 108 | 0.4% | 99.4% |  |
-| 109 | 0.6% | 99.0% |  |
+| 105 | 0.1% | 99.8% |  |
+| 106 | 0.2% | 99.7% |  |
+| 107 | 0.3% | 99.5% |  |
+| 108 | 0.8% | 99.3% |  |
+| 109 | 0.8% | 98% |  |
 | 110 | 0.8% | 98% |  |
-| 111 | 1.4% | 98% |  |
-| 112 | 2% | 96% |  |
-| 113 | 2% | 95% |  |
-| 114 | 3% | 92% |  |
-| 115 | 4% | 89% |  |
-| 116 | 5% | 85% |  |
-| 117 | 5% | 79% |  |
-| 118 | 7% | 74% |  |
-| 119 | 8% | 67% |  |
-| 120 | 6% | 59% |  |
-| 121 | 7% | 52% | Median |
-| 122 | 6% | 45% |  |
-| 123 | 5% | 39% |  |
-| 124 | 5% | 35% |  |
-| 125 | 5% | 30% |  |
-| 126 | 4% | 24% |  |
-| 127 | 4% | 20% |  |
-| 128 | 3% | 16% |  |
-| 129 | 2% | 13% |  |
-| 130 | 3% | 12% |  |
-| 131 | 4% | 9% |  |
-| 132 | 2% | 6% |  |
-| 133 | 2% | 4% |  |
-| 134 | 0.9% | 2% |  |
-| 135 | 0.2% | 1.5% |  |
-| 136 | 0.3% | 1.3% |  |
-| 137 | 0.4% | 1.0% |  |
-| 138 | 0.3% | 0.5% |  |
-| 139 | 0.1% | 0.3% |  |
-| 140 | 0.1% | 0.1% |  |
-| 141 | 0% | 0.1% |  |
-| 142 | 0% | 0% |  |
+| 111 | 1.5% | 97% |  |
+| 112 | 2% | 95% |  |
+| 113 | 3% | 93% |  |
+| 114 | 3% | 91% |  |
+| 115 | 4% | 88% |  |
+| 116 | 5% | 83% |  |
+| 117 | 5% | 78% |  |
+| 118 | 5% | 73% |  |
+| 119 | 7% | 69% |  |
+| 120 | 8% | 62% |  |
+| 121 | 9% | 54% | Median |
+| 122 | 9% | 45% |  |
+| 123 | 5% | 37% |  |
+| 124 | 5% | 31% |  |
+| 125 | 5% | 26% |  |
+| 126 | 6% | 21% |  |
+| 127 | 3% | 15% |  |
+| 128 | 2% | 12% |  |
+| 129 | 2% | 10% |  |
+| 130 | 0.9% | 8% |  |
+| 131 | 1.1% | 7% |  |
+| 132 | 0.8% | 6% |  |
+| 133 | 1.4% | 5% |  |
+| 134 | 1.2% | 4% |  |
+| 135 | 0.4% | 3% |  |
+| 136 | 0.6% | 2% |  |
+| 137 | 1.0% | 2% |  |
+| 138 | 0.5% | 0.6% |  |
+| 139 | 0.1% | 0.1% |  |
+| 140 | 0% | 0% |  |
 
 ### Partidul Social Democrat – Uniunea Salvați România
 
@@ -1147,53 +1180,54 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 93 | 0% | 100% |  |
+| 92 | 0% | 100% |  |
+| 93 | 0.1% | 99.9% |  |
 | 94 | 0.1% | 99.9% |  |
-| 95 | 0.1% | 99.9% |  |
-| 96 | 0.3% | 99.7% |  |
-| 97 | 0.2% | 99.5% |  |
-| 98 | 0.4% | 99.2% |  |
-| 99 | 0.4% | 98.8% |  |
-| 100 | 0.8% | 98% |  |
-| 101 | 1.0% | 98% |  |
+| 95 | 0.1% | 99.8% |  |
+| 96 | 0.6% | 99.7% |  |
+| 97 | 0.2% | 99.1% |  |
+| 98 | 0.6% | 98.9% |  |
+| 99 | 0.2% | 98% |  |
+| 100 | 1.1% | 98% |  |
+| 101 | 0.4% | 97% |  |
 | 102 | 1.0% | 97% |  |
-| 103 | 1.1% | 96% |  |
-| 104 | 3% | 95% |  |
-| 105 | 1.3% | 92% |  |
-| 106 | 2% | 90% |  |
-| 107 | 2% | 88% |  |
+| 103 | 2% | 96% |  |
+| 104 | 2% | 94% |  |
+| 105 | 2% | 92% |  |
+| 106 | 2% | 91% |  |
+| 107 | 3% | 88% |  |
 | 108 | 2% | 86% |  |
-| 109 | 2% | 85% |  |
-| 110 | 2% | 83% |  |
-| 111 | 2% | 81% |  |
+| 109 | 1.2% | 84% |  |
+| 110 | 2% | 82% |  |
+| 111 | 2% | 80% |  |
 | 112 | 2% | 79% |  |
-| 113 | 2% | 77% |  |
+| 113 | 3% | 77% |  |
 | 114 | 3% | 75% |  |
-| 115 | 2% | 71% |  |
-| 116 | 3% | 69% |  |
-| 117 | 3% | 66% |  |
-| 118 | 4% | 63% |  |
-| 119 | 4% | 58% |  |
-| 120 | 5% | 54% |  |
-| 121 | 5% | 49% |  |
-| 122 | 4% | 44% | Median |
-| 123 | 6% | 40% |  |
-| 124 | 4% | 34% |  |
-| 125 | 4% | 29% |  |
-| 126 | 4% | 25% | Last Result |
-| 127 | 5% | 21% |  |
-| 128 | 4% | 16% |  |
-| 129 | 3% | 12% |  |
-| 130 | 2% | 9% |  |
-| 131 | 2% | 7% |  |
-| 132 | 1.5% | 5% |  |
+| 115 | 2% | 72% |  |
+| 116 | 4% | 70% |  |
+| 117 | 3% | 65% |  |
+| 118 | 4% | 62% |  |
+| 119 | 5% | 58% |  |
+| 120 | 6% | 53% |  |
+| 121 | 3% | 48% | Median |
+| 122 | 5% | 44% |  |
+| 123 | 7% | 40% |  |
+| 124 | 7% | 33% |  |
+| 125 | 4% | 26% |  |
+| 126 | 3% | 22% | Last Result |
+| 127 | 4% | 18% |  |
+| 128 | 4% | 14% |  |
+| 129 | 2% | 10% |  |
+| 130 | 2% | 8% |  |
+| 131 | 2% | 6% |  |
+| 132 | 1.1% | 4% |  |
 | 133 | 1.1% | 3% |  |
-| 134 | 0.6% | 2% |  |
-| 135 | 0.6% | 1.5% |  |
-| 136 | 0.3% | 0.8% |  |
-| 137 | 0.2% | 0.5% |  |
-| 138 | 0.1% | 0.3% |  |
-| 139 | 0.1% | 0.2% |  |
+| 134 | 0.5% | 2% |  |
+| 135 | 0.7% | 1.3% |  |
+| 136 | 0.2% | 0.6% |  |
+| 137 | 0.2% | 0.4% |  |
+| 138 | 0.1% | 0.2% |  |
+| 139 | 0.1% | 0.1% |  |
 | 140 | 0% | 0.1% |  |
 | 141 | 0% | 0% |  |
 
@@ -1203,50 +1237,47 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 87 | 0% | 100% |  |
-| 88 | 0.1% | 99.9% |  |
-| 89 | 0.2% | 99.8% |  |
-| 90 | 0.2% | 99.7% |  |
-| 91 | 0.4% | 99.5% |  |
-| 92 | 0.6% | 99.1% |  |
-| 93 | 0.9% | 98% |  |
-| 94 | 1.2% | 98% |  |
-| 95 | 2% | 96% |  |
-| 96 | 2% | 95% |  |
-| 97 | 2% | 92% |  |
-| 98 | 3% | 90% |  |
-| 99 | 4% | 86% |  |
-| 100 | 5% | 82% |  |
-| 101 | 4% | 78% |  |
-| 102 | 5% | 73% |  |
-| 103 | 6% | 68% |  |
-| 104 | 6% | 62% |  |
-| 105 | 5% | 57% |  |
-| 106 | 5% | 51% |  |
-| 107 | 6% | 46% | Median |
-| 108 | 4% | 40% |  |
-| 109 | 5% | 36% |  |
-| 110 | 3% | 32% |  |
-| 111 | 3% | 28% | Last Result |
-| 112 | 4% | 25% |  |
-| 113 | 2% | 21% |  |
-| 114 | 2% | 19% |  |
-| 115 | 4% | 17% |  |
-| 116 | 2% | 13% |  |
-| 117 | 1.4% | 11% |  |
-| 118 | 2% | 10% |  |
-| 119 | 2% | 8% |  |
-| 120 | 0.9% | 7% |  |
-| 121 | 1.4% | 6% |  |
-| 122 | 1.3% | 4% |  |
-| 123 | 0.7% | 3% |  |
-| 124 | 1.2% | 2% |  |
-| 125 | 0.3% | 1.1% |  |
-| 126 | 0.2% | 0.8% |  |
-| 127 | 0.3% | 0.6% |  |
-| 128 | 0.1% | 0.3% |  |
-| 129 | 0.1% | 0.3% |  |
-| 130 | 0.1% | 0.1% |  |
+| 90 | 0% | 100% |  |
+| 91 | 0.1% | 99.9% |  |
+| 92 | 0.1% | 99.8% |  |
+| 93 | 0.3% | 99.7% |  |
+| 94 | 0.3% | 99.4% |  |
+| 95 | 0.7% | 99.1% |  |
+| 96 | 0.9% | 98% |  |
+| 97 | 1.0% | 98% |  |
+| 98 | 1.3% | 97% |  |
+| 99 | 4% | 95% |  |
+| 100 | 3% | 92% |  |
+| 101 | 6% | 89% |  |
+| 102 | 5% | 83% |  |
+| 103 | 6% | 77% |  |
+| 104 | 6% | 71% |  |
+| 105 | 6% | 66% |  |
+| 106 | 6% | 60% |  |
+| 107 | 7% | 54% | Median |
+| 108 | 6% | 48% |  |
+| 109 | 5% | 42% |  |
+| 110 | 5% | 37% |  |
+| 111 | 5% | 32% | Last Result |
+| 112 | 4% | 27% |  |
+| 113 | 3% | 24% |  |
+| 114 | 2% | 20% |  |
+| 115 | 2% | 18% |  |
+| 116 | 2% | 16% |  |
+| 117 | 2% | 13% |  |
+| 118 | 2% | 12% |  |
+| 119 | 2% | 10% |  |
+| 120 | 1.2% | 8% |  |
+| 121 | 2% | 7% |  |
+| 122 | 1.3% | 5% |  |
+| 123 | 1.0% | 4% |  |
+| 124 | 1.3% | 3% |  |
+| 125 | 0.4% | 1.3% |  |
+| 126 | 0.1% | 0.9% |  |
+| 127 | 0.4% | 0.8% |  |
+| 128 | 0% | 0.4% |  |
+| 129 | 0.2% | 0.3% |  |
+| 130 | 0.1% | 0.2% |  |
 | 131 | 0% | 0.1% |  |
 | 132 | 0% | 0% |  |
 
@@ -1256,53 +1287,51 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 71 | 0.1% | 100% |  |
-| 72 | 0.1% | 99.9% |  |
-| 73 | 0.2% | 99.8% |  |
-| 74 | 0.3% | 99.6% |  |
-| 75 | 0.6% | 99.3% |  |
-| 76 | 0.8% | 98.8% |  |
-| 77 | 0.9% | 98% |  |
-| 78 | 2% | 97% |  |
-| 79 | 3% | 95% |  |
-| 80 | 3% | 93% |  |
-| 81 | 2% | 90% |  |
-| 82 | 4% | 87% |  |
-| 83 | 4% | 83% |  |
-| 84 | 3% | 79% |  |
-| 85 | 5% | 76% |  |
-| 86 | 7% | 71% |  |
-| 87 | 4% | 65% |  |
-| 88 | 4% | 61% |  |
-| 89 | 5% | 57% | Last Result |
-| 90 | 4% | 52% |  |
-| 91 | 3% | 48% | Median |
-| 92 | 4% | 45% |  |
-| 93 | 5% | 41% |  |
-| 94 | 4% | 36% |  |
-| 95 | 3% | 32% |  |
+| 72 | 0% | 100% |  |
+| 73 | 0.1% | 99.9% |  |
+| 74 | 0.1% | 99.9% |  |
+| 75 | 0.1% | 99.8% |  |
+| 76 | 0.1% | 99.7% |  |
+| 77 | 0.5% | 99.6% |  |
+| 78 | 0.4% | 99.1% |  |
+| 79 | 0.9% | 98.7% |  |
+| 80 | 0.8% | 98% |  |
+| 81 | 2% | 97% |  |
+| 82 | 3% | 95% |  |
+| 83 | 3% | 92% |  |
+| 84 | 4% | 89% |  |
+| 85 | 2% | 85% |  |
+| 86 | 5% | 83% |  |
+| 87 | 8% | 78% |  |
+| 88 | 4% | 70% |  |
+| 89 | 6% | 66% | Last Result |
+| 90 | 6% | 60% |  |
+| 91 | 5% | 54% | Median |
+| 92 | 7% | 49% |  |
+| 93 | 5% | 43% |  |
+| 94 | 5% | 37% |  |
+| 95 | 2% | 33% |  |
 | 96 | 4% | 30% |  |
 | 97 | 4% | 26% |  |
 | 98 | 3% | 22% |  |
 | 99 | 2% | 19% |  |
-| 100 | 2% | 17% |  |
-| 101 | 5% | 15% |  |
-| 102 | 1.0% | 10% |  |
-| 103 | 1.5% | 9% |  |
+| 100 | 3% | 18% |  |
+| 101 | 4% | 15% |  |
+| 102 | 0.9% | 11% |  |
+| 103 | 2% | 10% |  |
 | 104 | 2% | 8% |  |
-| 105 | 1.2% | 6% |  |
-| 106 | 0.7% | 5% |  |
-| 107 | 0.7% | 4% |  |
-| 108 | 1.4% | 3% |  |
-| 109 | 0.5% | 2% |  |
-| 110 | 0.2% | 1.2% |  |
-| 111 | 0.6% | 1.0% |  |
+| 105 | 1.3% | 6% |  |
+| 106 | 0.4% | 4% |  |
+| 107 | 1.1% | 4% |  |
+| 108 | 2% | 3% |  |
+| 109 | 0.2% | 1.2% |  |
+| 110 | 0.4% | 1.0% |  |
+| 111 | 0.2% | 0.6% |  |
 | 112 | 0.1% | 0.4% |  |
 | 113 | 0.1% | 0.3% |  |
-| 114 | 0% | 0.2% |  |
+| 114 | 0% | 0.1% |  |
 | 115 | 0.1% | 0.1% |  |
-| 116 | 0% | 0.1% |  |
-| 117 | 0% | 0% |  |
+| 116 | 0% | 0% |  |
 
 ### Partidul Național Liberal – Romániai Magyar Demokrata Szövetség – Parties of ethnic minorities
 
@@ -1310,44 +1339,45 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 73 | 0% | 100% |  |
-| 74 | 0.1% | 99.9% |  |
+| 74 | 0.1% | 100% |  |
 | 75 | 0.1% | 99.9% |  |
 | 76 | 0.3% | 99.8% |  |
 | 77 | 0.5% | 99.5% |  |
-| 78 | 0.9% | 99.0% |  |
-| 79 | 1.1% | 98% |  |
-| 80 | 2% | 97% |  |
-| 81 | 3% | 95% |  |
-| 82 | 3% | 92% |  |
-| 83 | 4% | 89% |  |
-| 84 | 5% | 85% |  |
-| 85 | 5% | 81% |  |
-| 86 | 6% | 76% |  |
-| 87 | 6% | 70% |  |
-| 88 | 6% | 64% |  |
-| 89 | 6% | 58% |  |
-| 90 | 6% | 52% | Last Result, Median |
-| 91 | 5% | 46% |  |
-| 92 | 5% | 41% |  |
-| 93 | 5% | 36% |  |
-| 94 | 6% | 31% |  |
-| 95 | 4% | 25% |  |
-| 96 | 5% | 20% |  |
-| 97 | 3% | 15% |  |
-| 98 | 2% | 12% |  |
-| 99 | 3% | 10% |  |
-| 100 | 2% | 7% |  |
-| 101 | 2% | 6% |  |
-| 102 | 1.2% | 4% |  |
-| 103 | 0.7% | 2% |  |
-| 104 | 0.7% | 2% |  |
-| 105 | 0.5% | 1.1% |  |
-| 106 | 0.2% | 0.6% |  |
-| 107 | 0.2% | 0.4% |  |
-| 108 | 0.1% | 0.2% |  |
-| 109 | 0.1% | 0.1% |  |
-| 110 | 0% | 0% |  |
+| 78 | 0.6% | 99.0% |  |
+| 79 | 1.0% | 98% |  |
+| 80 | 1.4% | 97% |  |
+| 81 | 3% | 96% |  |
+| 82 | 4% | 93% |  |
+| 83 | 2% | 90% |  |
+| 84 | 4% | 87% |  |
+| 85 | 5% | 83% |  |
+| 86 | 8% | 78% |  |
+| 87 | 4% | 70% |  |
+| 88 | 5% | 66% |  |
+| 89 | 7% | 61% |  |
+| 90 | 4% | 55% | Last Result, Median |
+| 91 | 7% | 51% |  |
+| 92 | 5% | 43% |  |
+| 93 | 6% | 38% |  |
+| 94 | 6% | 33% |  |
+| 95 | 4% | 26% |  |
+| 96 | 4% | 22% |  |
+| 97 | 4% | 19% |  |
+| 98 | 2% | 15% |  |
+| 99 | 3% | 13% |  |
+| 100 | 2% | 10% |  |
+| 101 | 3% | 9% |  |
+| 102 | 2% | 5% |  |
+| 103 | 0.5% | 4% |  |
+| 104 | 1.2% | 3% |  |
+| 105 | 1.0% | 2% |  |
+| 106 | 0.4% | 1.0% |  |
+| 107 | 0.2% | 0.6% |  |
+| 108 | 0.1% | 0.3% |  |
+| 109 | 0.2% | 0.2% |  |
+| 110 | 0% | 0.1% |  |
+| 111 | 0% | 0.1% |  |
+| 112 | 0% | 0% |  |
 
 ### Partidul Social Democrat
 
@@ -1356,56 +1386,53 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 56 | 0% | 100% |  |
-| 57 | 0% | 99.9% |  |
+| 57 | 0.1% | 99.9% |  |
 | 58 | 0.1% | 99.9% |  |
 | 59 | 0.3% | 99.8% |  |
-| 60 | 0.3% | 99.5% |  |
-| 61 | 0.6% | 99.2% |  |
-| 62 | 0.4% | 98.7% |  |
-| 63 | 1.1% | 98% |  |
-| 64 | 1.5% | 97% |  |
-| 65 | 1.0% | 96% |  |
-| 66 | 3% | 95% |  |
-| 67 | 2% | 91% |  |
-| 68 | 2% | 89% |  |
-| 69 | 2% | 87% |  |
-| 70 | 3% | 85% |  |
-| 71 | 2% | 83% |  |
+| 60 | 0.2% | 99.5% |  |
+| 61 | 1.0% | 99.3% |  |
+| 62 | 0.6% | 98% |  |
+| 63 | 1.3% | 98% |  |
+| 64 | 1.3% | 96% |  |
+| 65 | 1.4% | 95% |  |
+| 66 | 1.3% | 94% |  |
+| 67 | 3% | 92% |  |
+| 68 | 1.4% | 90% |  |
+| 69 | 2% | 88% |  |
+| 70 | 2% | 86% |  |
+| 71 | 3% | 84% |  |
 | 72 | 2% | 81% |  |
-| 73 | 0.7% | 79% |  |
-| 74 | 1.0% | 78% |  |
-| 75 | 0.8% | 77% |  |
-| 76 | 1.0% | 76% |  |
+| 73 | 0.6% | 79% |  |
+| 74 | 0.8% | 79% |  |
+| 75 | 1.2% | 78% |  |
+| 76 | 1.4% | 77% |  |
 | 77 | 1.0% | 75% |  |
-| 78 | 0.8% | 74% |  |
-| 79 | 1.3% | 74% |  |
-| 80 | 2% | 72% |  |
-| 81 | 2% | 70% |  |
-| 82 | 3% | 68% |  |
-| 83 | 3% | 65% |  |
-| 84 | 4% | 62% |  |
-| 85 | 5% | 58% |  |
-| 86 | 5% | 53% | Last Result, Median |
-| 87 | 6% | 48% |  |
-| 88 | 5% | 42% |  |
-| 89 | 5% | 37% |  |
-| 90 | 5% | 32% |  |
-| 91 | 5% | 26% |  |
-| 92 | 5% | 21% |  |
-| 93 | 4% | 17% |  |
-| 94 | 3% | 13% |  |
-| 95 | 3% | 10% |  |
-| 96 | 2% | 7% |  |
-| 97 | 1.4% | 5% |  |
-| 98 | 1.1% | 3% |  |
-| 99 | 0.8% | 2% |  |
-| 100 | 0.6% | 2% |  |
-| 101 | 0.4% | 0.9% |  |
-| 102 | 0.2% | 0.5% |  |
-| 103 | 0.1% | 0.3% |  |
-| 104 | 0.1% | 0.2% |  |
-| 105 | 0% | 0.1% |  |
-| 106 | 0% | 0% |  |
+| 78 | 1.2% | 74% |  |
+| 79 | 1.5% | 73% |  |
+| 80 | 4% | 72% |  |
+| 81 | 3% | 68% |  |
+| 82 | 3% | 65% |  |
+| 83 | 5% | 62% |  |
+| 84 | 5% | 57% |  |
+| 85 | 6% | 52% | Median |
+| 86 | 5% | 46% | Last Result |
+| 87 | 8% | 41% |  |
+| 88 | 6% | 33% |  |
+| 89 | 6% | 27% |  |
+| 90 | 7% | 22% |  |
+| 91 | 2% | 15% |  |
+| 92 | 2% | 12% |  |
+| 93 | 5% | 10% |  |
+| 94 | 2% | 5% |  |
+| 95 | 0.7% | 3% |  |
+| 96 | 0.9% | 3% |  |
+| 97 | 0.9% | 2% |  |
+| 98 | 0.3% | 0.8% |  |
+| 99 | 0.2% | 0.5% |  |
+| 100 | 0.1% | 0.3% |  |
+| 101 | 0.1% | 0.1% |  |
+| 102 | 0% | 0.1% |  |
+| 103 | 0% | 0% |  |
 
 ### Partidul Național Liberal – Romániai Magyar Demokrata Szövetség
 
@@ -1413,44 +1440,45 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 54 | 0% | 100% |  |
-| 55 | 0.1% | 99.9% |  |
+| 55 | 0.1% | 100% |  |
 | 56 | 0.1% | 99.9% |  |
 | 57 | 0.3% | 99.8% |  |
 | 58 | 0.5% | 99.5% |  |
-| 59 | 0.9% | 99.0% |  |
-| 60 | 1.1% | 98% |  |
-| 61 | 2% | 97% |  |
-| 62 | 3% | 95% |  |
-| 63 | 3% | 92% |  |
-| 64 | 4% | 89% |  |
-| 65 | 5% | 85% |  |
-| 66 | 5% | 81% |  |
-| 67 | 6% | 76% |  |
-| 68 | 6% | 70% |  |
-| 69 | 6% | 64% |  |
-| 70 | 6% | 58% |  |
-| 71 | 6% | 52% | Last Result, Median |
-| 72 | 5% | 46% |  |
-| 73 | 5% | 41% |  |
-| 74 | 5% | 36% |  |
-| 75 | 6% | 31% |  |
-| 76 | 4% | 25% |  |
-| 77 | 5% | 20% |  |
-| 78 | 3% | 15% |  |
-| 79 | 2% | 12% |  |
-| 80 | 3% | 10% |  |
-| 81 | 2% | 7% |  |
-| 82 | 2% | 6% |  |
-| 83 | 1.2% | 4% |  |
-| 84 | 0.7% | 2% |  |
-| 85 | 0.7% | 2% |  |
-| 86 | 0.5% | 1.1% |  |
-| 87 | 0.2% | 0.6% |  |
-| 88 | 0.2% | 0.4% |  |
-| 89 | 0.1% | 0.2% |  |
-| 90 | 0.1% | 0.1% |  |
-| 91 | 0% | 0% |  |
+| 59 | 0.6% | 99.0% |  |
+| 60 | 1.0% | 98% |  |
+| 61 | 1.4% | 97% |  |
+| 62 | 3% | 96% |  |
+| 63 | 4% | 93% |  |
+| 64 | 2% | 90% |  |
+| 65 | 4% | 87% |  |
+| 66 | 5% | 83% |  |
+| 67 | 8% | 78% |  |
+| 68 | 4% | 70% |  |
+| 69 | 5% | 66% |  |
+| 70 | 7% | 61% |  |
+| 71 | 4% | 55% | Last Result, Median |
+| 72 | 7% | 51% |  |
+| 73 | 5% | 43% |  |
+| 74 | 6% | 38% |  |
+| 75 | 6% | 33% |  |
+| 76 | 4% | 26% |  |
+| 77 | 4% | 22% |  |
+| 78 | 4% | 19% |  |
+| 79 | 2% | 15% |  |
+| 80 | 3% | 13% |  |
+| 81 | 2% | 10% |  |
+| 82 | 3% | 9% |  |
+| 83 | 2% | 5% |  |
+| 84 | 0.5% | 4% |  |
+| 85 | 1.2% | 3% |  |
+| 86 | 1.0% | 2% |  |
+| 87 | 0.4% | 1.0% |  |
+| 88 | 0.2% | 0.6% |  |
+| 89 | 0.1% | 0.3% |  |
+| 90 | 0.2% | 0.2% |  |
+| 91 | 0% | 0.1% |  |
+| 92 | 0% | 0.1% |  |
+| 93 | 0% | 0% |  |
 
 ### Partidul Național Liberal
 
@@ -1458,41 +1486,40 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 40 | 0% | 100% |  |
-| 41 | 0.1% | 99.9% |  |
-| 42 | 0.2% | 99.9% |  |
-| 43 | 0.3% | 99.7% |  |
-| 44 | 0.6% | 99.3% |  |
-| 45 | 0.9% | 98.7% |  |
+| 41 | 0.1% | 100% |  |
+| 42 | 0.1% | 99.9% |  |
+| 43 | 0.3% | 99.8% |  |
+| 44 | 0.5% | 99.6% |  |
+| 45 | 0.6% | 99.1% |  |
 | 46 | 2% | 98% |  |
-| 47 | 3% | 96% |  |
-| 48 | 3% | 93% |  |
-| 49 | 5% | 90% | Last Result |
-| 50 | 5% | 85% |  |
-| 51 | 6% | 80% |  |
-| 52 | 7% | 74% |  |
-| 53 | 7% | 66% |  |
-| 54 | 7% | 59% |  |
-| 55 | 6% | 52% | Median |
-| 56 | 6% | 46% |  |
-| 57 | 7% | 40% |  |
-| 58 | 6% | 33% |  |
-| 59 | 4% | 27% |  |
+| 47 | 3% | 97% |  |
+| 48 | 3% | 94% |  |
+| 49 | 4% | 91% | Last Result |
+| 50 | 5% | 86% |  |
+| 51 | 5% | 81% |  |
+| 52 | 6% | 76% |  |
+| 53 | 9% | 70% |  |
+| 54 | 7% | 61% |  |
+| 55 | 6% | 54% | Median |
+| 56 | 7% | 48% |  |
+| 57 | 7% | 41% |  |
+| 58 | 4% | 33% |  |
+| 59 | 6% | 29% |  |
 | 60 | 4% | 23% |  |
 | 61 | 4% | 20% |  |
 | 62 | 3% | 16% |  |
-| 63 | 4% | 13% |  |
-| 64 | 2% | 9% |  |
-| 65 | 1.4% | 7% |  |
-| 66 | 2% | 5% |  |
-| 67 | 1.2% | 4% |  |
-| 68 | 1.0% | 3% |  |
-| 69 | 0.8% | 2% |  |
-| 70 | 0.3% | 0.7% |  |
-| 71 | 0.2% | 0.5% |  |
-| 72 | 0.1% | 0.3% |  |
+| 63 | 2% | 13% |  |
+| 64 | 2% | 11% |  |
+| 65 | 2% | 9% |  |
+| 66 | 2% | 6% |  |
+| 67 | 1.4% | 5% |  |
+| 68 | 1.3% | 3% |  |
+| 69 | 1.2% | 2% |  |
+| 70 | 0.2% | 0.9% |  |
+| 71 | 0.3% | 0.6% |  |
+| 72 | 0.1% | 0.4% |  |
 | 73 | 0.1% | 0.2% |  |
-| 74 | 0.1% | 0.1% |  |
+| 74 | 0.1% | 0.2% |  |
 | 75 | 0% | 0.1% |  |
 | 76 | 0% | 0% |  |
 
@@ -1500,6 +1527,6 @@ Only polls for which at least the sample size has been published are included in
 ## Technical Information
 
 + **Number of polls included in this average:** 4
-+ **Lowest number of simulations done in a poll included in this average:** 2,097,152
-+ **Total number of simulations done in the polls included in this average:** 8,388,608
-+ **Error estimate:** 3.70%
++ **Lowest number of simulations done in a poll included in this average:** 1,048,576
++ **Total number of simulations done in the polls included in this average:** 4,194,304
++ **Error estimate:** 1.72%
