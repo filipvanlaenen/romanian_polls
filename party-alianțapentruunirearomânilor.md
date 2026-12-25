@@ -10,48 +10,50 @@ Last result: **18.0%** (General Election of 1 December 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 35.0% | 32.9–37.4% | 32.3–38.1% | 31.8–38.7% | 30.9–39.8% |
+| N/A | [Poll Average](average.html) | 34.8% | 32.4–37.4% | 31.7–38.1% | 31.2–38.7% | 30.2–39.8% |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 33.0% | 31.3–34.8% | 30.8–35.3% | 30.4–35.7% | 29.6–36.6% |
+| [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 35.0% | 33.1–37.0% | 32.6–37.5% | 32.1–38.0% | 31.2–39.0% |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 36.6% | 34.7–38.6% | 34.1–39.2% | 33.7–39.6% | 32.8–40.6% |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 34.6% | 32.8–36.4% | 32.4–36.9% | 31.9–37.3% | 31.1–38.2% |
 | [22–27 October 2026](2026-10-27-CURS.html) | CURS | 34.0% | 32.2–35.9% | 31.6–36.4% | 31.2–36.9% | 30.3–37.8% |
 | [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 35.0% | 33.1–37.0% | 32.6–37.5% | 32.1–38.0% | 31.2–39.0% |
-| [16–22 September 2026](2026-09-22-CURS.html) | CURS | 34.0% | 32.2–35.9% | 31.7–36.4% | 31.3–36.9% | 30.4–37.8% |
-| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 36.0% | 34.1–38.0% | 33.5–38.5% | 33.1–39.0% | 32.2–39.9% |
-| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 39.7% | 37.9–41.6% | 37.3–42.2% | 36.9–42.7% | 36.0–43.6% |
-| [14–24 July 2026](2026-07-24-CURS.html) | CURS | 34.0% | 32.2–35.9% | 31.7–36.4% | 31.3–36.9% | 30.4–37.8% |
-| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 36.4% | 34.9–37.8% | 34.5–38.3% | 34.1–38.6% | 33.5–39.4% |
-| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 38.2% | 36.3–40.1% | 35.8–40.6% | 35.3–41.1% | 34.5–42.0% |
-| [1–14 May 2026](2026-05-14-CURS.html) | CURS | 32.0% | 30.5–33.5% | 30.1–33.9% | 29.8–34.3% | 29.1–35.0% |
-| [28 April–1 May 2026](2026-05-01-CURS.html) | CURS | 34.0% | 32.2–35.8% | 31.7–36.4% | 31.2–36.8% | 30.4–37.7% |
-| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 35.9% | 33.5–38.3% | 32.8–39.0% | 32.3–39.6% | 31.1–40.8% |
-| [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro | 37.0% | 35.2–38.9% | 34.6–39.4% | 34.2–39.9% | 33.3–40.8% |
-| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 35.9% | 34.0–37.9% | 33.5–38.4% | 33.0–38.9% | 32.1–39.9% |
-| [23–27 March 2026](2026-03-27-CURS.html) | CURS | 33.0% | 31.5–34.6% | 31.1–35.1% | 30.7–35.4% | 30.0–36.2% |
-| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 35.0% | 33.1–37.0% | 32.6–37.5% | 32.1–38.0% | 31.2–39.0% |
-| [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro | 38.0% | 36.1–39.9% | 35.6–40.5% | 35.2–40.9% | 34.3–41.8% |
-| [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN | 36.9% | 34.7–39.4% | 34.0–40.1% | 33.5–40.6% | 32.4–41.8% |
-| [14–23 January 2026](2026-01-23-CURS.html) | CURS | 35.0% | 33.1–36.9% | 32.6–37.4% | 32.1–37.9% | 31.3–38.8% |
-| [12–15 January 2026](2026-01-15-INSCOP.html) | INSCOP <br> informat.ro | 40.9% | 39.0–42.8% | 38.5–43.4% | 38.0–43.9% | 37.1–44.8% |
-| [10–19 December 2025](2025-12-19-CURS.html) | CURS | 35.0% | 33.1–36.9% | 32.6–37.4% | 32.1–37.9% | 31.3–38.8% |
-| [4–17 December 2025](2025-12-17-IRES.html) | IRES | 36.0% | 34.1–37.9% | 33.5–38.5% | 33.1–39.0% | 32.2–39.9% |
-| [25 October–2 November 2025](2025-11-02-INSCOP.html) | INSCOP <br> informat.ro | 38.0% | 36.9–39.2% | 36.5–39.5% | 36.3–39.8% | 35.7–40.3% |
-| [14–26 October 2025](2025-10-26-CURS.html) | CURS | 35.0% | 33.2–37.0% | 32.6–37.5% | 32.2–38.0% | 31.3–38.9% |
-| [6–10 October 2025](2025-10-10-INSCOP.html) | INSCOP <br> informat.ro | 40.0% | 38.1–41.9% | 37.6–42.5% | 37.1–42.9% | 36.2–43.9% |
-| [5–19 September 2025](2025-09-19-CURS.html) | CURS | 34.0% | 32.2–35.9% | 31.7–36.4% | 31.3–36.9% | 30.4–37.8% |
-| [9–18 September 2025](2025-09-18-Avangarde.html) | Avangarde | 41.0% | 39.3–42.8% | 38.8–43.3% | 38.3–43.7% | 37.5–44.6% |
-| [1–9 September 2025](2025-09-09-INSCOP.html) | INSCOP <br> informat.ro | 40.8% | 38.9–42.7% | 38.4–43.3% | 37.9–43.7% | 37.0–44.7% |
-| [21–23 July 2025](2025-07-23-Sociopol.html) | Sociopol <br> RomâniaTV | 38.0% | 36.1–40.0% | 35.5–40.6% | 35.1–41.1% | 34.1–42.0% |
-| [15–23 July 2025](2025-07-23-INSOMAR.html) | INSOMAR | 36.5% | 34.6–38.4% | 34.0–39.0% | 33.5–39.5% | 32.6–40.4% |
-| [10–12 July 2025](2025-07-12-FlashData.html) | FlashData | 38.0% | 37.3–38.7% | 37.1–38.9% | 36.9–39.1% | 36.6–39.5% |
-| [4–10 July 2025](2025-07-10-CURS.html) | CURS | 38.0% | 36.1–39.9% | 35.5–40.4% | 35.1–40.9% | 34.2–41.9% |
-| [20–26 June 2025](2025-06-26-INSCOP.html) | INSCOP <br> informat.ro | 40.4% | 38.7–42.4% | 38.2–42.9% | 37.7–43.4% | 36.8–44.3% |
+| [16–22 September 2026](2026-09-22-CURS.html) | CURS | 34.0% | N/A | N/A | N/A | N/A |
+| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 36.0% | N/A | N/A | N/A | N/A |
+| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 39.7% | N/A | N/A | N/A | N/A |
+| [14–24 July 2026](2026-07-24-CURS.html) | CURS | 34.0% | N/A | N/A | N/A | N/A |
+| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 36.4% | N/A | N/A | N/A | N/A |
+| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 38.2% | N/A | N/A | N/A | N/A |
+| [1–14 May 2026](2026-05-14-CURS.html) | CURS | 32.0% | N/A | N/A | N/A | N/A |
+| [28 April–1 May 2026](2026-05-01-CURS.html) | CURS | 34.0% | N/A | N/A | N/A | N/A |
+| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 35.9% | N/A | N/A | N/A | N/A |
+| [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro | 37.0% | N/A | N/A | N/A | N/A |
+| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 35.9% | N/A | N/A | N/A | N/A |
+| [23–27 March 2026](2026-03-27-CURS.html) | CURS | 33.0% | N/A | N/A | N/A | N/A |
+| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 35.0% | N/A | N/A | N/A | N/A |
+| [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro | 38.0% | N/A | N/A | N/A | N/A |
+| [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN | 36.9% | N/A | N/A | N/A | N/A |
+| [14–23 January 2026](2026-01-23-CURS.html) | CURS | 35.0% | N/A | N/A | N/A | N/A |
+| [12–15 January 2026](2026-01-15-INSCOP.html) | INSCOP <br> informat.ro | 40.9% | N/A | N/A | N/A | N/A |
+| [10–19 December 2025](2025-12-19-CURS.html) | CURS | 35.0% | N/A | N/A | N/A | N/A |
+| [4–17 December 2025](2025-12-17-IRES.html) | IRES | 36.0% | N/A | N/A | N/A | N/A |
+| [25 October–2 November 2025](2025-11-02-INSCOP.html) | INSCOP <br> informat.ro | 38.0% | N/A | N/A | N/A | N/A |
+| [14–26 October 2025](2025-10-26-CURS.html) | CURS | 35.0% | N/A | N/A | N/A | N/A |
+| [6–10 October 2025](2025-10-10-INSCOP.html) | INSCOP <br> informat.ro | 40.0% | N/A | N/A | N/A | N/A |
+| [5–19 September 2025](2025-09-19-CURS.html) | CURS | 34.0% | N/A | N/A | N/A | N/A |
+| [9–18 September 2025](2025-09-18-Avangarde.html) | Avangarde | 41.0% | N/A | N/A | N/A | N/A |
+| [1–9 September 2025](2025-09-09-INSCOP.html) | INSCOP <br> informat.ro | 40.8% | N/A | N/A | N/A | N/A |
+| [21–23 July 2025](2025-07-23-Sociopol.html) | Sociopol <br> RomâniaTV | 38.0% | N/A | N/A | N/A | N/A |
+| [15–23 July 2025](2025-07-23-INSOMAR.html) | INSOMAR | 36.5% | N/A | N/A | N/A | N/A |
+| [10–12 July 2025](2025-07-12-FlashData.html) | FlashData | 38.0% | N/A | N/A | N/A | N/A |
+| [4–10 July 2025](2025-07-10-CURS.html) | CURS | 38.0% | N/A | N/A | N/A | N/A |
+| [20–26 June 2025](2025-06-26-INSCOP.html) | INSCOP <br> informat.ro | 40.4% | N/A | N/A | N/A | N/A |
 | [26–30 May 2025](2025-05-30-INSCOP.html) | INSCOP | 38.1% | N/A | N/A | N/A | N/A |
-| [26–30 May 2025](2025-05-30-CURS.html) | CURS | 35.0% | 33.3–36.7% | 32.8–37.2% | 32.4–37.6% | 31.6–38.5% |
-| [26–28 May 2025](2025-05-28-Sociopol.html) | Sociopol <br> RomâniaTV | 36.0% | 34.0–38.0% | 33.5–38.5% | 33.0–39.0% | 32.1–39.9% |
-| [23–28 May 2025](2025-05-28-Avangarde.html) | Avangarde | 32.0% | 30.4–33.7% | 29.9–34.2% | 29.5–34.6% | 28.7–35.4% |
-| [24–26 April 2025](2025-04-26-FlashData.html) | FlashData | 26.0% | 25.3–26.7% | 25.2–26.9% | 25.0–27.0% | 24.7–27.3% |
+| [26–30 May 2025](2025-05-30-CURS.html) | CURS | 35.0% | N/A | N/A | N/A | N/A |
+| [26–28 May 2025](2025-05-28-Sociopol.html) | Sociopol <br> RomâniaTV | 36.0% | N/A | N/A | N/A | N/A |
+| [23–28 May 2025](2025-05-28-Avangarde.html) | Avangarde | 32.0% | N/A | N/A | N/A | N/A |
+| [24–26 April 2025](2025-04-26-FlashData.html) | FlashData | 26.0% | N/A | N/A | N/A | N/A |
 | [3–5 April 2025](2025-04-05-FlashData.html) | FlashData | 27.0% | N/A | N/A | N/A | N/A |
-| [24–28 March 2025](2025-03-28-Verifield.html) | Verifield | 31.7% | 30.0–33.6% | 29.5–34.1% | 29.0–34.6% | 28.2–35.4% |
+| [24–28 March 2025](2025-03-28-Verifield.html) | Verifield | 31.7% | N/A | N/A | N/A | N/A |
 | [14–16 February 2025](2025-02-16-FlashData.html) | FlashData | 27.9% | N/A | N/A | N/A | N/A |
 | [21–25 January 2025](2025-01-25-CURS.html) | CURS | 22.0% | N/A | N/A | N/A | N/A |
 | [10–16 January 2025](2025-01-16-Avangarde.html) | Avangarde | 29.0% | N/A | N/A | N/A | N/A |
@@ -73,18 +75,18 @@ The following table shows the probability mass function per percentage block of 
 | 25.5–26.5% | 0% | 100% |  |
 | 26.5–27.5% | 0% | 100% |  |
 | 27.5–28.5% | 0% | 100% |  |
-| 28.5–29.5% | 0% | 100% |  |
-| 29.5–30.5% | 0.2% | 100% |  |
-| 30.5–31.5% | 1.4% | 99.8% |  |
-| 31.5–32.5% | 5% | 98% |  |
-| 32.5–33.5% | 13% | 93% |  |
-| 33.5–34.5% | 20% | 81% |  |
-| 34.5–35.5% | 22% | 60% | Median |
-| 35.5–36.5% | 18% | 38% |  |
-| 36.5–37.5% | 11% | 20% |  |
-| 37.5–38.5% | 6% | 9% |  |
+| 28.5–29.5% | 0.1% | 100% |  |
+| 29.5–30.5% | 0.7% | 99.9% |  |
+| 30.5–31.5% | 3% | 99.1% |  |
+| 31.5–32.5% | 8% | 96% |  |
+| 32.5–33.5% | 14% | 88% |  |
+| 33.5–34.5% | 19% | 74% |  |
+| 34.5–35.5% | 19% | 55% | Median |
+| 35.5–36.5% | 16% | 35% |  |
+| 36.5–37.5% | 11% | 19% |  |
+| 37.5–38.5% | 5% | 8% |  |
 | 38.5–39.5% | 2% | 3% |  |
-| 39.5–40.5% | 0.6% | 0.8% |  |
+| 39.5–40.5% | 0.6% | 0.7% |  |
 | 40.5–41.5% | 0.1% | 0.1% |  |
 | 41.5–42.5% | 0% | 0% |  |
 
@@ -97,48 +99,50 @@ Last result: **63** seats (General Election of 1 December 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 121 | 114–130 | 112–132 | 111–133 | 107–138 |
-| [4–6 December 2026](2026-12-06-ARP.html) | ARP | 127 | 119–133 | 118–135 | 117–137 | 112–140 |
-| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 120 | 114–126 | 112–127 | 111–129 | 108–132 |
+| N/A | [Poll Average](average.html) | 121 | 114–128 | 112–133 | 110–135 | 107–138 |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 117 | 111–123 | 108–125 | 108–126 | 104–129 |
+| [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 121 | 115–128 | 113–130 | 112–132 | 109–134 |
+| [4–6 December 2026](2026-12-06-ARP.html) | ARP | 125 | 119–135 | 118–137 | 115–137 | 112–138 |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 120 | 114–126 | 112–128 | 111–129 | 108–132 |
 | [22–27 October 2026](2026-10-27-CURS.html) | CURS | 119 | 113–126 | 112–128 | 110–129 | 106–132 |
 | [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 120 | 113–126 | 111–128 | 109–130 | 106–133 |
-| [16–22 September 2026](2026-09-22-CURS.html) | CURS | 118 | 112–124 | 110–126 | 109–127 | 106–131 |
-| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 129 | 120–134 | 119–136 | 118–137 | 115–141 |
-| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 138 | 131–146 | 130–147 | 127–148 | 123–152 |
-| [14–24 July 2026](2026-07-24-CURS.html) | CURS | 117 | 111–123 | 109–125 | 107–126 | 105–129 |
-| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 127 | 117–128 | 117–128 | 117–131 | 114–133 |
-| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 131 | 125–138 | 123–139 | 122–141 | 119–144 |
-| [1–14 May 2026](2026-05-14-CURS.html) | CURS | 110 | 105–115 | 104–116 | 102–118 | 100–120 |
-| [28 April–1 May 2026](2026-05-01-CURS.html) | CURS | 118 | 112–124 | 110–126 | 108–127 | 105–130 |
-| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 125 | 116–134 | 114–136 | 112–138 | 109–143 |
-| [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro | 129 | 122–135 | 120–137 | 119–139 | 116–142 |
-| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 123 | 117–129 | 115–130 | 113–132 | 110–135 |
-| [23–27 March 2026](2026-03-27-CURS.html) | CURS | 119 | 113–124 | 111–126 | 110–127 | 107–129 |
-| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 126 | 120–132 | 118–134 | 117–137 | 113–139 |
-| [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro | 136 | 130–143 | 128–144 | 126–146 | 123–150 |
-| [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN | 121 | 114–129 | 112–131 | 110–133 | 107–137 |
-| [14–23 January 2026](2026-01-23-CURS.html) | CURS | 117 | 109–124 | 107–126 | 106–128 | 103–132 |
-| [12–15 January 2026](2026-01-15-INSCOP.html) | INSCOP <br> informat.ro | 143 | 137–150 | 135–151 | 133–153 | 130–156 |
-| [10–19 December 2025](2025-12-19-CURS.html) | CURS | 118 | 111–126 | 108–128 | 107–130 | 104–132 |
-| [4–17 December 2025](2025-12-17-IRES.html) | IRES | 127 | 121–134 | 119–137 | 118–138 | 115–141 |
-| [25 October–2 November 2025](2025-11-02-INSCOP.html) | INSCOP <br> informat.ro | 133 | 129–137 | 128–138 | 127–139 | 126–141 |
-| [14–26 October 2025](2025-10-26-CURS.html) | CURS | 115 | 109–121 | 107–123 | 105–125 | 102–128 |
-| [6–10 October 2025](2025-10-10-INSCOP.html) | INSCOP <br> informat.ro | 140 | 134–146 | 132–149 | 130–150 | 127–153 |
-| [5–19 September 2025](2025-09-19-CURS.html) | CURS | 114 | 107–122 | 105–124 | 103–126 | 101–129 |
-| [9–18 September 2025](2025-09-18-Avangarde.html) | Avangarde | 141 | 136–147 | 134–148 | 132–150 | 129–153 |
-| [1–9 September 2025](2025-09-09-INSCOP.html) | INSCOP <br> informat.ro | 141 | 135–147 | 133–149 | 131–150 | 128–153 |
-| [21–23 July 2025](2025-07-23-Sociopol.html) | Sociopol <br> RomâniaTV | 130 | 123–136 | 123–137 | 121–140 | 118–143 |
-| [15–23 July 2025](2025-07-23-INSOMAR.html) | INSOMAR | 131 | 126–139 | 123–143 | 122–144 | 119–145 |
-| [10–12 July 2025](2025-07-12-FlashData.html) | FlashData | 129 | 126–131 | 126–132 | 125–132 | 124–134 |
-| [4–10 July 2025](2025-07-10-CURS.html) | CURS | 131 | 124–138 | 122–140 | 120–141 | 116–145 |
-| [20–26 June 2025](2025-06-26-INSCOP.html) | INSCOP <br> informat.ro | 140 | 133–147 | 131–149 | 129–150 | 125–153 |
+| [16–22 September 2026](2026-09-22-CURS.html) | CURS |  |  |  |  |  |
+| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
+| [14–24 July 2026](2026-07-24-CURS.html) | CURS |  |  |  |  |  |
+| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP |  |  |  |  |  |
+| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
+| [1–14 May 2026](2026-05-14-CURS.html) | CURS |  |  |  |  |  |
+| [28 April–1 May 2026](2026-05-01-CURS.html) | CURS |  |  |  |  |  |
+| [1–10 April 2026](2026-04-10-ARP.html) | ARP |  |  |  |  |  |
+| [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
+| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol |  |  |  |  |  |
+| [23–27 March 2026](2026-03-27-CURS.html) | CURS |  |  |  |  |  |
+| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
+| [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN |  |  |  |  |  |
+| [14–23 January 2026](2026-01-23-CURS.html) | CURS |  |  |  |  |  |
+| [12–15 January 2026](2026-01-15-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
+| [10–19 December 2025](2025-12-19-CURS.html) | CURS |  |  |  |  |  |
+| [4–17 December 2025](2025-12-17-IRES.html) | IRES |  |  |  |  |  |
+| [25 October–2 November 2025](2025-11-02-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
+| [14–26 October 2025](2025-10-26-CURS.html) | CURS |  |  |  |  |  |
+| [6–10 October 2025](2025-10-10-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
+| [5–19 September 2025](2025-09-19-CURS.html) | CURS |  |  |  |  |  |
+| [9–18 September 2025](2025-09-18-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [1–9 September 2025](2025-09-09-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
+| [21–23 July 2025](2025-07-23-Sociopol.html) | Sociopol <br> RomâniaTV |  |  |  |  |  |
+| [15–23 July 2025](2025-07-23-INSOMAR.html) | INSOMAR |  |  |  |  |  |
+| [10–12 July 2025](2025-07-12-FlashData.html) | FlashData |  |  |  |  |  |
+| [4–10 July 2025](2025-07-10-CURS.html) | CURS |  |  |  |  |  |
+| [20–26 June 2025](2025-06-26-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
 | [26–30 May 2025](2025-05-30-INSCOP.html) | INSCOP |  |  |  |  |  |
-| [26–30 May 2025](2025-05-30-CURS.html) | CURS | 115 | 109–123 | 107–124 | 106–126 | 103–129 |
-| [26–28 May 2025](2025-05-28-Sociopol.html) | Sociopol <br> RomâniaTV | 132 | 125–139 | 123–140 | 122–142 | 118–146 |
-| [23–28 May 2025](2025-05-28-Avangarde.html) | Avangarde | 114 | 107–119 | 106–121 | 105–123 | 101–126 |
-| [24–26 April 2025](2025-04-26-FlashData.html) | FlashData | 111 | 109–114 | 108–115 | 107–115 | 106–117 |
+| [26–30 May 2025](2025-05-30-CURS.html) | CURS |  |  |  |  |  |
+| [26–28 May 2025](2025-05-28-Sociopol.html) | Sociopol <br> RomâniaTV |  |  |  |  |  |
+| [23–28 May 2025](2025-05-28-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [24–26 April 2025](2025-04-26-FlashData.html) | FlashData |  |  |  |  |  |
 | [3–5 April 2025](2025-04-05-FlashData.html) | FlashData |  |  |  |  |  |
-| [24–28 March 2025](2025-03-28-Verifield.html) | Verifield | 106 | 101–112 | 99–115 | 97–115 | 95–119 |
+| [24–28 March 2025](2025-03-28-Verifield.html) | Verifield |  |  |  |  |  |
 | [14–16 February 2025](2025-02-16-FlashData.html) | FlashData |  |  |  |  |  |
 | [21–25 January 2025](2025-01-25-CURS.html) | CURS |  |  |  |  |  |
 | [10–16 January 2025](2025-01-16-Avangarde.html) | Avangarde |  |  |  |  |  |
@@ -191,45 +195,43 @@ The following table shows the probability mass function per seat for the [poll a
 | 100 | 0% | 100% |  |
 | 101 | 0% | 100% |  |
 | 102 | 0% | 100% |  |
-| 103 | 0% | 100% |  |
+| 103 | 0% | 99.9% |  |
 | 104 | 0.1% | 99.9% |  |
-| 105 | 0.1% | 99.9% |  |
-| 106 | 0.2% | 99.8% |  |
-| 107 | 0.3% | 99.6% |  |
-| 108 | 0.4% | 99.4% |  |
-| 109 | 0.6% | 99.0% |  |
+| 105 | 0.1% | 99.8% |  |
+| 106 | 0.2% | 99.7% |  |
+| 107 | 0.3% | 99.5% |  |
+| 108 | 0.8% | 99.3% |  |
+| 109 | 0.8% | 98% |  |
 | 110 | 0.8% | 98% |  |
-| 111 | 1.4% | 98% |  |
-| 112 | 2% | 96% |  |
-| 113 | 2% | 95% |  |
-| 114 | 3% | 92% |  |
-| 115 | 4% | 89% |  |
-| 116 | 5% | 85% |  |
-| 117 | 5% | 79% |  |
-| 118 | 7% | 74% |  |
-| 119 | 8% | 67% |  |
-| 120 | 6% | 59% |  |
-| 121 | 7% | 52% | Median |
-| 122 | 6% | 45% |  |
-| 123 | 5% | 39% |  |
-| 124 | 5% | 35% |  |
-| 125 | 5% | 30% |  |
-| 126 | 4% | 24% |  |
-| 127 | 4% | 20% |  |
-| 128 | 3% | 16% |  |
-| 129 | 2% | 13% |  |
-| 130 | 3% | 12% |  |
-| 131 | 4% | 9% |  |
-| 132 | 2% | 6% |  |
-| 133 | 2% | 4% |  |
-| 134 | 0.9% | 2% |  |
-| 135 | 0.2% | 1.5% |  |
-| 136 | 0.3% | 1.3% |  |
-| 137 | 0.4% | 1.0% |  |
-| 138 | 0.3% | 0.5% |  |
-| 139 | 0.1% | 0.3% |  |
-| 140 | 0.1% | 0.1% |  |
-| 141 | 0% | 0.1% |  |
-| 142 | 0% | 0% |  |
+| 111 | 1.5% | 97% |  |
+| 112 | 2% | 95% |  |
+| 113 | 3% | 93% |  |
+| 114 | 3% | 91% |  |
+| 115 | 4% | 88% |  |
+| 116 | 5% | 83% |  |
+| 117 | 5% | 78% |  |
+| 118 | 5% | 73% |  |
+| 119 | 7% | 69% |  |
+| 120 | 8% | 62% |  |
+| 121 | 9% | 54% | Median |
+| 122 | 9% | 45% |  |
+| 123 | 5% | 37% |  |
+| 124 | 5% | 31% |  |
+| 125 | 5% | 26% |  |
+| 126 | 6% | 21% |  |
+| 127 | 3% | 15% |  |
+| 128 | 2% | 12% |  |
+| 129 | 2% | 10% |  |
+| 130 | 0.9% | 8% |  |
+| 131 | 1.1% | 7% |  |
+| 132 | 0.8% | 6% |  |
+| 133 | 1.4% | 5% |  |
+| 134 | 1.2% | 4% |  |
+| 135 | 0.4% | 3% |  |
+| 136 | 0.6% | 2% |  |
+| 137 | 1.0% | 2% |  |
+| 138 | 0.5% | 0.6% |  |
+| 139 | 0.1% | 0.1% |  |
+| 140 | 0% | 0% |  |
 
 
